@@ -4,10 +4,16 @@ The public Guild Hall is live at [rowdyroom.site/forever](https://rowdyroom.site
 
 The member application, officer review, roster, character profiles, professions, gear and wish lists, calendar, raid RSVPs and waitlist, group finder, and member boards were exercised with disposable local accounts. The production homepage and anonymous roster redirect were checked in a browser. The guild leader account is active, and public applications are open.
 
-The live members-only roster contains 59 WoW Forever characters imported from a verified US armory snapshot. The guild leader’s character profile includes the observed professions and gear snapshot. Direct Blizzard refresh is deferred. The guild Discord application is installed on the verified server and the signed-in site links to both approved channels. Message snapshots still require the bot credential and a live refresh test.
+The live members-only roster contains 59 WoW Forever characters imported from a verified US armory snapshot. The guild leader’s character profile includes the observed professions and gear snapshot. Direct Blizzard refresh is deferred. The guild Discord application is installed on the verified server and the signed-in site links to both approved channels. Approved message snapshots are active for signed-in guild members.
 
-Protected record: `site/rowdys-rebels-guild-2026-11-29`. Recovery package: `guild-forever-20261129`. Next action: complete first-time Discord bot credential setup and verify the channel refresh.
+Protected record: `site/rowdys-rebels-guild-2026-11-29`. Recovery package: `guild-forever-20261129`. See the activation checkpoint below.
 
 ## Moderator and voice advice preparation
 
 A local upgrade adds staff-triggered timeouts, allowlisted role assignment, typed guild guidance, and opt-in voice advice. Seven tests passed locally. The upgrade is staged and has not been connected to Discord. Activation still requires the bot credential and scoped Discord access, plus live tests of commands and voice.
+
+## Rebel activation — November 29, 2026
+
+Rebel is live with a custom avatar. Both selected Discord channels refresh on the private Guild Hall while the PC worker is online. An anonymous access check, private typed reply, owner protection during the moderation test, and spoken playback in the advice channel passed. Seven local checks passed, including speech recognition. Live member-microphone input and a live role assignment remain open at this checkpoint.
+
+The owner approved retirement of the legacy streaming integrations. Discord confirmed that these integrations and their managed roles were removed. The guild’s chat and voice features remain available.
