@@ -1,5 +1,10 @@
 ## 2026-11-29 — Rebel profession rankings and guild schedule answers
 
+## 2026-11-29 — Rebel voice controls
+
+- Improved roster-aware recognition of spoken names, added spelled-name clarification, and added Discord and website controls for interrupting a reply. Both named roster cases passed live synthetic microphone checks.
+
+
 ## 2026-11-29 — Simplified Rebel setup
 
 - A single Guild Hall link opens an account-specific Windows download or a Mac setup command. The Windows install and upload passed with a disposable account. Rebel posted the live link in Discord.
