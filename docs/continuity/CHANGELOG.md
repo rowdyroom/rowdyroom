@@ -1,3 +1,8 @@
+## 2026-11-29 — Additional public guild recruitment
+
+- Verified the ForeverMeta and WoW Forever Tools listings. The Tools guild card expires December 13.
+- The signed-in Blizzard forum still has no eligible Retail character or posting permission for the session.
+
 ## 2026-11-29 — Rowdys Rebels recruitment and alert follow-up
 
 - Verified five public recruiting placements and one in-game General message. Each directs applicants to Guild Hall.
