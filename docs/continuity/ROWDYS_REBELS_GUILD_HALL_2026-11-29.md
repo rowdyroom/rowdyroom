@@ -65,3 +65,7 @@ Members follow one Guild Hall setup link. After sign-in, Windows delivers a sing
 ## Spoken name clarification and voice interruption — November 29, 2026
 
 Rebel uses current guild names to help recognize spoken titles and names with multiple parts. Members can spell a name in a question or as a short follow-up. Ambiguous matches prompt a choice. The requesting speaker can interrupt a Discord voice reply with a short stop phrase or `/rebel-stop`. Guild Hall has a Stop reply control. Synthetic interruption tests verified stopping playback and ignoring other speakers in the test harness.
+
+## Discord voice interruption repair — November 29, 2026
+
+Rebel keeps the requesting member’s audio subscription open for the active voice turn and checks short clips for interruption commands such as Stop and Halt. This removes the need for a new speaking event while the bot is answering. The earlier live attempt was reported as missed. The new receiver passed decoded audio tests without a speaking event. The name correction recognizes documented speech spellings of Mr. Peave only while that character is present in the roster.
