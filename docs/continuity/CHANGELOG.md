@@ -1,3 +1,8 @@
+## 2026-11-29 — Private Rebel application alerts
+
+- New valid Guild Hall applications now trigger a private Rebel DM with the Officers link. Application details remain in Guild Hall.
+- Verified the signed-out deep link and read back a labeled test DM from production.
+
 ## 2026-11-29 — Rebel item statistics
 
 - Added exact item stats by name, ID, character slot, or an equipped item referred to in a follow-up.
