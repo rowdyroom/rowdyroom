@@ -69,3 +69,5 @@ Rebel uses current guild names to help recognize spoken titles and names with mu
 ## Discord voice interruption repair — November 29, 2026
 
 Rebel keeps the requesting member’s audio subscription open for the active voice turn and checks short clips for interruption commands such as Stop and Halt. This removes the need for a new speaking event while the bot is answering. The earlier live attempt was reported as missed. The new receiver passed decoded audio tests without a speaking event. The name correction recognizes documented speech spellings of Mr. Peave only while that character is present in the roster.
+
+The owner confirmed both physical checks worked in Discord. The interruption was owner-reported and was not independently recorded as a stop event in the worker log.
