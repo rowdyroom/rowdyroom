@@ -1,3 +1,9 @@
+## Simplified Rebel Game Sync setup — November 29, 2026
+
+The signed-in setup page gives Windows members one download and Mac members one Terminal command. Windows install and upload passed in a disposable test. Mac install remains untested. Rebel posted the live setup link in Discord.
+
+[Setup](https://rowdyroom.site/forever/?p=game-sync) · [Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/f4eeb46e1b7f590cf25bd271d867ef826d4359ce/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v16 SHA-256 `875a88413e9089672ff03394b32a5776a9f25f3fe769ef9f4ed602bc0739f9d6`. Check run `2f16d1a6-aaa3-419b-ad0f-9e782bec80fe`. Recovery `guild-forever-20261129/rowdys-rebels-setup-recovery-20261129.zip` SHA-256 `36fbe79e45248ab4496dfccfe1e36241bbee96dc2fa4eff6e46013c7a667f56c`.
+
 ## Rebel Game Sync and conversational replies — November 29, 2026
 
 The live guild site imports learned recipes and finished quests from paired Forever characters, and answers with short spoken summaries. One live character passed. Other members need one-time pairing. Quest lines with ambiguous routes need a specific quest step.
