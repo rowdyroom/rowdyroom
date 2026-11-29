@@ -1,3 +1,9 @@
+## Rowdys Rebels Discord app installed — November 29, 2026
+
+The guild bot was added to the verified Discord server. Its two approved channel links are live on the members-only Guild Hall Discord page. Message snapshots require the initial bot credential and a live refresh test. Blizzard data remains available through the existing armory snapshot.
+
+[Guild Hall follow-up](https://github.com/rowdyroom/rowdyroom/blob/3fb12e2f6b545af488c320562b6e76d5f7579d85/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v3 SHA-256 `919fe2eeb68d998a487449682288d0ac07bab8ed4d242cf48bbf72990c626a06`. Check run `f7997e5c-9fea-4a15-9f55-8a77e511a4cd`. Local recovery `guild-forever-20261129`; link release SHA-256 `bf75502c3a887e629b373d906122cca1bd652b9a8560ca4ee267fc284c788599`. Next: confirm owner generated the Discord credential, save it directly in the website's private settings, and verify refresh.
+
 ## Rowdys Rebels Guild Hall active — November 29, 2026
 
 The guild leader account and website applications are active at [rowdyroom.site/forever](https://rowdyroom.site/forever/). The member-only roster now shows 59 real characters from the US armory snapshot. Direct Blizzard refresh and Discord channel snapshots await authenticated provider setup.
