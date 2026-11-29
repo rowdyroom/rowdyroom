@@ -1,5 +1,10 @@
 ## 2026-11-29 — Rebel profession rankings and guild schedule answers
 
+## 2026-11-29 — Rebel live voice repair
+
+- Repaired spoken interruption to work from the active caller’s audio packets without depending on a new speaking event. Added Halt and roster-bound recognition of reported name variants.
+
+
 ## 2026-11-29 — Rebel voice controls
 
 - Improved roster-aware recognition of spoken names, added spelled-name clarification, and added Discord and website controls for interrupting a reply. Both named roster cases passed live synthetic microphone checks.
