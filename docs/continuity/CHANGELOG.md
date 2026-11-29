@@ -1,3 +1,7 @@
+## 2026-11-29 — Rebel on-page assistant and application update
+
+Deployed the lower-right Rebel widget, shared Discord and website voice, character gear and crafting lookups, and the required 21+ application confirmation. [Guild Hall release](ROWDYS_REBELS_GUILD_HALL_2026-11-29.md).
+
 ## 2026-11-29 — Guild Hall sign-in and Rebel voice
 
 Verified the HTTP-to-HTTPS redirect and fresh Guild Hall leader sign-in. Rebel joined Voice Chat muted and deafened.
