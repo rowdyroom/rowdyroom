@@ -89,3 +89,5 @@ The owner confirmed both physical checks worked in Discord. The interruption was
 Routine replies lead with the requested result. Coverage is available when requested. Rebel no longer reads a generic guide list or chat-placement filler when it cannot match a question. Roster questions accept split speech tokens, and Discord retries the same audio locally with the shared class and profession vocabulary when it needs clarification. No transcript is kept for this retry.
 
 The corrected build passed live answer-route tests and a synthetic speech loop for the exact questions. It produced 12 blacksmiths, 1 engineer and 13 paladins, with all three answers in the compound audio and no coverage boilerplate. The first owner microphone attempt before the correction received a generic reply.
+
+The owner retested the corrected release in Discord Voice Chat and confirmed hearing all three counts. The service log shows three completed wake, capture, recognition, and playback turns after the release.
