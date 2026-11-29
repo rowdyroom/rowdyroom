@@ -1,3 +1,8 @@
+## 2026-11-29 — Rebel concise replies and speech recovery
+
+- Removed routine coverage and narration filler from replies. Added a short clarification and a local vocabulary retry when a spoken roster question fails to resolve.
+- Verified coverage on request and the exact three acceptance questions using synthetic speech, the live answer service, and local Rebel voice synthesis.
+
 ## 2026-11-29 — Rebel roster analytics and longer voice turns
 
 - Extended guild counts, comparisons, and rankings to classes and character levels, with filters across classes and professions.
