@@ -1,3 +1,9 @@
+## Rebel short conversations and profession totals — November 29, 2026
+
+Rebel retains a subject for two minutes per Discord member or signed-in Guild Hall tab and answers up to four questions at once. Profession questions now cover distinct-character counts, common and rare skills, comparisons, overlap, and minimum skill. Live Guild Hall and Discord backend tests passed. A live Discord voice call was outside this verification.
+
+[Deployment record](https://github.com/rowdyroom/rowdyroom/blob/b4f03855b3a7d98e151281e63b462732a4f482c2/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v20, SHA-256 `78a29ac422faa0ce1ba2ce5cabce472b51544611aff91655b0e3b8d81e94f52f`. Recovery archive `rowdys-rebels-conversation-recovery-20261129.zip` is indexed in the local deployment log, SHA-256 `9eeb4224a1fce19ebce35f718a12e1e22538b1cc1b2c5459de30e3f95fc155c7`. Checks `6143dc81-3fcf-4664-85de-dfc1350fa66f`. Live deployment is independent of the documentation branch.
+
 ## Rebel live Discord interruption repair — November 29, 2026
 
 After a live report that stop and a character name were missed, the bot now listens for interruption directly on the requesting member’s voice packets. Decoded-audio Stop and Halt tests passed. The owner confirmed both checks in Discord. The worker log did not independently record the stop.
