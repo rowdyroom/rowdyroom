@@ -1,3 +1,9 @@
+## Rebel recipe materials and sources — November 29, 2026
+
+Rebel answers with Forever reagent quantities, acquisition sources, and guild crafter information. Live website and Discord backend checks passed. Automatic learned-recipe and quest sync remain unconnected.
+
+[Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/e7ed306a9be0c71df2d103663ba2b84e5dbd751b/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v14 SHA-256 `a30ed2668c11c331f8d039ca246adb208c925f788ec3d39a32cd0064430703a2`. Check run `2aeb4d44-e415-43bd-9a4d-e9cab0d42a85`. Dated recovery ZIP SHA-256 `ef748e7d6fdd734a36401f076f8419ff6ead920b633c204dc0a0e0cdf3cd0ffd`.
+
 ## Rebel profession rankings and live guild schedule — November 29, 2026
 
 Rebel answers highest-skill and leaderboard questions from a dated profession snapshot. The PC worker refreshes the snapshot, and schedule answers come from the live Guild Hall calendar.
