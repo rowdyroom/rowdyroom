@@ -37,3 +37,7 @@ A subsequent live push-to-talk test recognized the request, played the correct a
 ## Website microphone and exact guild lookups — November 29, 2026
 
 The widget has a microphone selector and input meter. A live browser recording through the PC microphone returned the exact requested shield. Rebel answers specific gear and crafting requests directly and reports when the guild has no confirmed recipe match.
+
+## Automatic Hey Rebel in Voice Chat — November 29, 2026
+
+Members can say Hey Rebel in Voice Chat, wait for the tone, and ask a question. The voice channel displays a notice and each member can save an exclusion. Wake clips are checked locally and discarded. A live request verified detection, follow-up speech recognition, and playback in the same channel without a setup command.
