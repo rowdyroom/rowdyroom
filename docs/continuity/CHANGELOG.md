@@ -1,5 +1,10 @@
 ## 2026-11-29 — Rebel profession rankings and guild schedule answers
 
+## 2026-11-29 — Simplified Rebel setup
+
+- A single Guild Hall link opens an account-specific Windows download or a Mac setup command. The Windows install and upload passed with a disposable account. Rebel posted the live link in Discord.
+
+
 ## 2026-11-29 — Rebel Game Sync and concise replies
 
 - Paired character exports now feed learned recipes and quest completion into Guild Hall. Live tests covered a synced crafter, a finished quest, and a partially completed chain. Spoken replies lead with the answer and keep detailed lists in text.
