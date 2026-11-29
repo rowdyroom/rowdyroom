@@ -1,3 +1,9 @@
+## Expanded Rebel answers — November 29, 2026
+
+Rebel handles 68 additional guild and gameplay help topics. Live lookups add attendance and waitlist counts, personal RSVP and Game Sync on Guild Hall, and quest facts and linked steps. Live Discord and Guild Hall answer tests and a synthetic voice test passed.
+
+[Deployment record](https://github.com/rowdyroom/rowdyroom/blob/19e2e15f7a8017bb9ef7538cd61cf3226475258d/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v23, SHA-256 `0988e6fd11c9842137866031bad756c3f01f4117bdace94c79beb5c39dbe749e`. Local recovery `rowdys-rebels-handbook-recovery-20261129.zip`, SHA-256 `bf6184a8bae8fb0c9e569dc0a178d21066a5905ffdd41a7dde717f4ef44ea818`. Checks `e8db535e-a648-4d48-8d70-e963c4a81a8c`. The guild site is live independently of the documentation branch.
+
 ## Rebel roster questions and concise replies — November 29, 2026
 
 Rebel counts and compares classes, combines class with level or profession, and answers up to four questions per turn. Discord listens for up to 20 seconds and can retry unfamiliar roster questions with local vocabulary. Routine replies give the answer and provide coverage on request. Both live answer routes and the corrected synthetic speech loop passed. The owner confirmed hearing all three counts in the corrected live Discord Voice Chat retest.
