@@ -1,3 +1,9 @@
+## Rebel Guild Member repair — November 29, 2026
+
+The zero-permission Guild Member role passed a live add-and-remove test. Rebel restarted and refreshed the private snapshots. Live microphone input remains open.
+
+[Guild Hall role repair](https://github.com/rowdyroom/rowdyroom/blob/861bd5967faac1b806b6c0bcbc0a2e28d691c57c/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v6 SHA-256 `49010d5818fe590667fdd1c930fbaf533a2e6b02b7c27234a7c01a49a82e9fa9`. Check run `66cd2581-d2b7-4b69-aec0-431aa73c37b8`. The existing local Guild Hall deployment notes and private worker rollback config carry the repair details.
+
 ## Rebel online and legacy Discord integrations retired — November 29, 2026
 
 Private chat snapshots, typed advice, moderator owner protection, and voice playback passed live. Removed the old streaming integrations at the owner's direction. Live member microphone input and role assignment remain open.
