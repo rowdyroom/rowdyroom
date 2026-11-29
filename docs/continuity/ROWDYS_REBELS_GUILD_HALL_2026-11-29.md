@@ -61,3 +61,7 @@ Members can pair Rebel Game Sync from My Character. The addon and companion impo
 ## Simplified Game Sync setup — November 29, 2026
 
 Members follow one Guild Hall setup link. After sign-in, Windows delivers a single setup download and Mac shows one Terminal command. Both use a short-lived personal activation. The Windows setup and automatic snapshot upload passed in an isolated Windows test. Live downloads were checked and Rebel announced the setup in Discord. First-time in-game loading still requires a WoW restart and opening each profession once. Mac installation was untested.
+
+## Spoken name clarification and voice interruption — November 29, 2026
+
+Rebel uses current guild names to help recognize spoken titles and names with multiple parts. Members can spell a name in a question or as a short follow-up. Ambiguous matches prompt a choice. The requesting speaker can interrupt a Discord voice reply with a short stop phrase or `/rebel-stop`. Guild Hall has a Stop reply control. Synthetic interruption tests verified stopping playback and ignoring other speakers in the test harness.
