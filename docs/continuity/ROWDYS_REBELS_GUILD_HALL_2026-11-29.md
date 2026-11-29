@@ -53,3 +53,7 @@ Rebel ranks published profession skill numerically, handles ties, and reports so
 ## Recipe materials and sources — November 29, 2026
 
 Rebel uses the attributed Azebott Forever catalog to answer recipe and enchant questions with reagent quantities, acquisition sources, tools, and recipe unlocks where available. Listed guild crafters retain their existing sharing rules. Published profession skill can suggest whom to ask when no exact craft is listed. The live Guild Hall and Discord lookup passed Runecloth Bag and Minor Speed checks. Learned-recipe and quest progress sync remain unconnected.
+
+## Automatic character progress and conversational Rebel replies — November 29, 2026
+
+Members can pair Rebel Game Sync from My Character. The addon and companion import learned recipes and completed quests after the game saves its data. Discord sharing is optional. A live character import verified learned recipes, quest completion, and partial chain progress. Missing character data remains unknown, and ambiguous quest lines need a specific quest step or ID. Rebel gives the direct answer first and leaves detailed lists and sources in the written reply.
