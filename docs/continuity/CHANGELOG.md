@@ -1,3 +1,8 @@
+## 2026-11-29 — Rebel roster analytics and longer voice turns
+
+- Extended guild counts, comparisons, and rankings to classes and character levels, with filters across classes and professions.
+- Extended Discord voice capture and playback for questions with several parts. Verified the live answer routes and synthetic speech for the three acceptance questions.
+
 ## 2026-11-29 — Rebel follow-ups and guild profession totals
 
 - Added two-minute per-member or per-tab context and up to four questions per turn.
