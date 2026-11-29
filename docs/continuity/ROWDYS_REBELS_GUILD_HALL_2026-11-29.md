@@ -110,3 +110,17 @@ The owner retested the corrected release in Discord Voice Chat and confirmed hea
 - New online applications trigger a private Rebel DM to the verified guild owner with a link to Officers. The DM contains no applicant details.
 - The alert is queued with the application and sent after submission. Pending delivery retries are processed during the existing Discord refresh. The Officers link resumes the authorized view after sign-in.
 - Local application, queue and access tests passed. Discord API readback verified one labeled test DM from the production Guild Hall send path. No test application was created in production.
+
+## Public recruitment placements — November 29, 2026
+
+The guild is recruiting on the North America Normal ruleset as a 21+ Horde guild for leveling, dungeons, and casual raids. Confirmed the [Guild Hall application link](https://rowdyroom.site/forever/?p=apply) in each listing.
+
+- [WoW Forever LFG](https://wowforeverlfg.com/guilds/rowdys-rebels-6csk)
+- [Guilds Forever](https://guildsforever.com/guilds/rowdys-rebels)
+- [Forever Community](https://forevercommunity.org/guilds/rowdys-rebels)
+- [r/wowforever recruitment thread](https://www.reddit.com/r/wowforever/comments/1y6398e/comment/19te0dvy56ydh/)
+- [r/wowguilds](https://www.reddit.com/r/wowguilds/comments/1y8sbh3/naforevernormalhorde_rowdys_rebels_21_leveling/)
+
+One in-game listing was verified in Durotar General. The Blizzard forum displayed posting restrictions for the signed-in session. WoW Forever Tools and ForeverMeta required their own sign-ins.
+
+A separate production application-form test confirmed one automatic private Rebel DM and zero pending entries after the disposable application was declined.
