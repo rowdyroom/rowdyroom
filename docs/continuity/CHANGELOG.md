@@ -1,3 +1,8 @@
+## 2026-11-29 — Rebel item statistics
+
+- Added exact item stats by name, ID, character slot, or an equipped item referred to in a follow-up.
+- Verified live Discord and Guild Hall results and synthetic speech, plus separate caller and stale-item regressions.
+
 ## 2026-11-29 — Rebel handbook and data-backed follow-ups
 
 - Added 68 tested topics and live guild event, attendance, personal sync and quest lookups.
