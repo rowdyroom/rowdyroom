@@ -1,3 +1,9 @@
+## Rebel browser microphone verified — November 29, 2026
+
+A signed-in browser mic recording returned the exact requested gear item. The widget has an input meter and microphone selection. Exact recipes distinguish verified guild offers from missing data.
+
+[Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/14ade248ebbce3294f1f6e703e94d16601b4fdc2/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v10 SHA-256 `d620d631baa2d7a01bafe03ac32e0614a5517a0071270e7ceb09c33bef41984a`. Check run `fd166f0e-c2f0-4348-bcd7-5ee82cc115f9`. Local recovery `guild-forever-20261129/rowdys-rebels-mic-direct-lookups-recovery-20261129.zip`, SHA-256 `a32c34c55ad6967eed4c2680fcb67d7602facedbbc132c155fddeb41a6766b13`.
+
 ## Rebel widget and shared voice — November 29, 2026
 
 The lower-right Rebel widget, Discord push-to-talk replies, crafting and gear lookups, and 21+ application confirmation are live. The live Discord and website voice tests passed. A physical browser microphone permission prompt remains untested.
