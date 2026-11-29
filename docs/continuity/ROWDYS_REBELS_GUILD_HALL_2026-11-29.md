@@ -71,3 +71,9 @@ Rebel uses current guild names to help recognize spoken titles and names with mu
 Rebel keeps the requesting member’s audio subscription open for the active voice turn and checks short clips for interruption commands such as Stop and Halt. This removes the need for a new speaking event while the bot is answering. The earlier live attempt was reported as missed. The new receiver passed decoded audio tests without a speaking event. The name correction recognizes documented speech spellings of Mr. Peave only while that character is present in the roster.
 
 The owner confirmed both physical checks worked in Discord. The interruption was owner-reported and was not independently recorded as a stop event in the worker log.
+
+## Short conversations and profession totals — November 29, 2026
+
+- Rebel keeps a subject in memory for two minutes of inactivity, scoped to each Discord member or signed-in Guild Hall tab. Members can say “New topic” to clear it. A single turn can contain up to four questions.
+- Rebel counts current guild characters with an armory profession, compares professions, and ranks the most or least common. Rankings default to primary professions. Members can include secondary professions, ask how many characters know both skills, or specify a minimum skill level. Ties are shown at the cutoff. Counts include coverage.
+- Authenticated live Guild Hall and Discord backend checks verified two independent character follow-ups, reset, a three-part recipe, a profession comparison and ranking in the same turn, and a profession follow-up. Local regression tests also covered duplicate records, departed characters, and missing profiles. The running Discord worker registered nine commands.
