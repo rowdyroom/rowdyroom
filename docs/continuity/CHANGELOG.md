@@ -1,5 +1,10 @@
 ## 2026-11-29 — Rebel profession rankings and guild schedule answers
 
+## 2026-11-29 — Rebel Game Sync and concise replies
+
+- Paired character exports now feed learned recipes and quest completion into Guild Hall. Live tests covered a synced crafter, a finished quest, and a partially completed chain. Spoken replies lead with the answer and keep detailed lists in text.
+
+
 ## 2026-11-29 — Rebel recipe materials
 
 - Deployed Forever crafting and enchant reagent quantities, acquisition sources, and exact listed crafter lookup across Guild Hall and the Discord backend. Learned recipe and quest profile sync remain unconnected.
