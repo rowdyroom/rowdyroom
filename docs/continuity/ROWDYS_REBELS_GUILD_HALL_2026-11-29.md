@@ -21,3 +21,7 @@ The owner approved retirement of the legacy streaming integrations. Discord conf
 ## Guild Member role repair — November 29, 2026
 
 Rebel can now manage the zero-permission Guild Member role. A live Discord add-and-remove test passed on the bot itself. The prior empty role was kept under an unused label for recovery. The restarted worker registered all five commands and refreshed the approved chat snapshots. Live member microphone input remains unverified.
+
+## HTTPS sign-in and Discord Voice Chat — November 29, 2026
+
+Guild Hall sends HTTP requests to HTTPS before starting a sign-in session. The redirect and a fresh leader sign-in passed in production. Rebel joins Voice Chat muted and deafened, and spoken advice remains an opt-in request in Rebel Advice.
