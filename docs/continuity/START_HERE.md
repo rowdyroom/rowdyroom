@@ -1,3 +1,9 @@
+## Rebel item statistics — November 29, 2026
+
+Rebel answers item stats by name, ID, character slot, or a follow-up about the equipped item it just identified. Verified with both live answer routes and synthetic speech.
+
+[Deployment record](https://github.com/rowdyroom/rowdyroom/blob/067863efc75e250ff8906f66e15e5dbe2b099813/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v24, SHA-256 `514d4de3bbdc0a144a129d912c1327665ce7d6bbbbe183fdc658dcf5dc32d7c7`. Local recovery `rowdys-rebels-item-stats-recovery-20261129.zip`, SHA-256 `db5da4261c6a13aea8d238cc13ed0c3d8ab74e8b58790f77158207ada20d1a0a`. Checks `d16416bb-05a9-47d4-b090-2dc8a9c14424`. The guild site is live independently of the documentation branch.
+
 ## Expanded Rebel answers — November 29, 2026
 
 Rebel handles 68 additional guild and gameplay help topics. Live lookups add attendance and waitlist counts, personal RSVP and Game Sync on Guild Hall, and quest facts and linked steps. Live Discord and Guild Hall answer tests and a synthetic voice test passed.
