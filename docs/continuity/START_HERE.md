@@ -1,3 +1,9 @@
+## Private Rebel application alerts — November 29, 2026
+
+New Guild Hall applications trigger a private Discord DM from Rebel with the Officers link. Application details stay on Guild Hall. A production test DM and authorized sign-in return both passed.
+
+[Deployment record](https://github.com/rowdyroom/rowdyroom/blob/d5572e9dac1817f76f0facac71861570b347fab5/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v25, SHA-256 `84af2a753f19c9a7b556540fcd37b13f6fc6ef74fbe898c5140820d652b32d88`. Local recovery `rowdys-rebels-application-alerts-recovery-20261129.zip`, SHA-256 `937e6e042a506462aab6f95570f0f4982ed267fdb23308ff817bf166d149fd5b`. Checks `b7fa5e07-d0ca-46af-8321-467d8239fb85`. The guild site is live independently of the documentation branch.
+
 ## Rebel item statistics — November 29, 2026
 
 Rebel answers item stats by name, ID, character slot, or a follow-up about the equipped item it just identified. Verified with both live answer routes and synthetic speech.
