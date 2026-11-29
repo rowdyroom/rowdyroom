@@ -57,3 +57,7 @@ Rebel uses the attributed Azebott Forever catalog to answer recipe and enchant q
 ## Automatic character progress and conversational Rebel replies — November 29, 2026
 
 Members can pair Rebel Game Sync from My Character. The addon and companion import learned recipes and completed quests after the game saves its data. Discord sharing is optional. A live character import verified learned recipes, quest completion, and partial chain progress. Missing character data remains unknown, and ambiguous quest lines need a specific quest step or ID. Rebel gives the direct answer first and leaves detailed lists and sources in the written reply.
+
+## Simplified Game Sync setup — November 29, 2026
+
+Members follow one Guild Hall setup link. After sign-in, Windows delivers a single setup download and Mac shows one Terminal command. Both use a short-lived personal activation. The Windows setup and automatic snapshot upload passed in an isolated Windows test. Live downloads were checked and Rebel announced the setup in Discord. First-time in-game loading still requires a WoW restart and opening each profession once. Mac installation was untested.
