@@ -1,3 +1,9 @@
+## Guild Hall secure sign-in and Discord voice — November 29, 2026
+
+HTTP now redirects to HTTPS before the Guild Hall creates a session. A new leader sign-in passed. Rebel is live in Voice Chat, muted and deafened. Member microphone input remains unverified.
+
+[Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/1701751dbaa753b3ecc5d806e061cbd174811cc5/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v7 SHA-256 `9060e84af987508e3681ebb0a5b84e38c59cf23b70bb4f9b175a5a2205b1a126`. Check run `c1b05ebb-fba2-4e1c-9d5f-4cb785f5bebe`. Local deployment notes and prior private worker configuration are retained for recovery.
+
 ## Rebel Guild Member repair — November 29, 2026
 
 The zero-permission Guild Member role passed a live add-and-remove test. Rebel restarted and refreshed the private snapshots. Live microphone input remains open.
