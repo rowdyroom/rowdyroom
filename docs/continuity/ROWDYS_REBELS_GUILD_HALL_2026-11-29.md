@@ -41,3 +41,7 @@ The widget has a microphone selector and input meter. A live browser recording t
 ## Automatic Hey Rebel in Voice Chat — November 29, 2026
 
 Members can say Hey Rebel in Voice Chat, wait for the tone, and ask a question. The voice channel displays a notice and each member can save an exclusion. Wake clips are checked locally and discarded. A live request verified detection, follow-up speech recognition, and playback in the same channel without a setup command.
+
+## Guild-wide roster matching — November 29, 2026
+
+The shared Rebel lookup refreshes its roster from the current public guild armory and handles spoken and typed name variants. It asks for clarification when multiple roster entries fit. Eight production cases and a signed-in widget lookup passed.
