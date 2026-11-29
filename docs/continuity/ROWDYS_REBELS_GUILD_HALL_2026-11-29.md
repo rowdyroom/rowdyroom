@@ -33,3 +33,7 @@ Guild Hall now has a bottom-right Rebel launcher. Approved members can ask by ty
 Rebel answered an approved synthetic microphone question in the same Discord Voice Chat. The production website accepted a synthetic WebM recording, transcribed it on the local worker, returned playable audio in Rebel’s upgraded voice, and cleared the one-time results. Applications require 21+ self-confirmation and display the confirmation to officers.
 
 A subsequent live push-to-talk test recognized the request, played the correct answer with the new voice, and returned Rebel to its muted and deafened idle state in Voice Chat.
+
+## Website microphone and exact guild lookups — November 29, 2026
+
+The widget has a microphone selector and input meter. A live browser recording through the PC microphone returned the exact requested shield. Rebel answers specific gear and crafting requests directly and reports when the guild has no confirmed recipe match.
