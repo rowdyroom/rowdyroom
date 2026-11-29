@@ -1,3 +1,7 @@
+## 2026-11-29 — Rebel online and legacy streaming integrations retired
+
+Verified private channel refresh, typed advice, owner protection and advice-channel playback. Live voice input and role assignment remain open. Retired the old streaming integrations with the guild owner's approval. [Guild Hall update](ROWDYS_REBELS_GUILD_HALL_2026-11-29.md).
+
 ## 2026-11-29 — Guild moderator and voice advice staged
 
 Seven local command-policy and voice checks passed. Bot credential, server permissions and live Discord tests are pending.
