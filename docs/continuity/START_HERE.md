@@ -1,3 +1,9 @@
+## Rebel roster questions and concise replies — November 29, 2026
+
+Rebel counts and compares classes, combines class with level or profession, and answers up to four questions per turn. Discord listens for up to 20 seconds and can retry unfamiliar roster questions with local vocabulary. Routine replies give the answer and provide coverage on request. Both live answer routes and the corrected synthetic speech loop passed. The initial live microphone test returned a generic reply before the correction.
+
+[Deployment record](https://github.com/rowdyroom/rowdyroom/blob/461fd3ccf33edf1a2e41f89e0b14a8984a4ca8e2/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v21, SHA-256 `882ea1b559bab23efd73c6a0cc3b6562d09038b3707fe2f3d464cebe2b2279cf`. Local recovery `rowdys-rebels-roster-voice-recovery-20261129.zip`, SHA-256 `d62dfbeec02a477ad5bd0848fd3852120ea907f6689e7e014fd0e1d7f40c1b75`. Checks `793078dd-57a3-431c-b810-641684365e62`. Live deployment is independent of the documentation branch.
+
 ## Rebel short conversations and profession totals — November 29, 2026
 
 Rebel retains a subject for two minutes per Discord member or signed-in Guild Hall tab and answers up to four questions at once. Profession questions now cover distinct-character counts, common and rare skills, comparisons, overlap, and minimum skill. Live Guild Hall and Discord backend tests passed. A live Discord voice call was outside this verification.
