@@ -1,3 +1,9 @@
+## Rebel Game Sync and conversational replies — November 29, 2026
+
+The live guild site imports learned recipes and finished quests from paired Forever characters, and answers with short spoken summaries. One live character passed. Other members need one-time pairing. Quest lines with ambiguous routes need a specific quest step.
+
+[Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/ea79e3afa8bfc9f43bc23e6b7b03afad6bc8da23/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v15 SHA-256 `b4a362458b54c56690b9305b698690d09d9664c95d4894aecd2a41609e2d9c60`. Check run `b99085c1-cf6b-4d73-a074-ef801aaed599`. Recovery `guild-forever-20261129/rowdys-rebels-game-sync-recovery-20261129.zip` SHA-256 `f75a359ef8c0932b1231ce9ef13c7e8cdd0905465246599150c393477eacda0b`.
+
 ## Rebel recipe materials and sources — November 29, 2026
 
 Rebel answers with Forever reagent quantities, acquisition sources, and guild crafter information. Live website and Discord backend checks passed. Automatic learned-recipe and quest sync remain unconnected.
