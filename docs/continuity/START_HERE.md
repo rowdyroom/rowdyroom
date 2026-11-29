@@ -1,3 +1,9 @@
+## Rebel widget and shared voice — November 29, 2026
+
+The lower-right Rebel widget, Discord push-to-talk replies, crafting and gear lookups, and 21+ application confirmation are live. The live Discord and website voice tests passed. A physical browser microphone permission prompt remains untested.
+
+[Guild Hall release](https://github.com/rowdyroom/rowdyroom/blob/e743b2fc391d0e1283872f5486790ab15b2810eb/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v9 SHA-256 `2ac619785f71719e691cdd1a13f8f86f68082d40159d61bc112ed96564531ad3`. Check run `7bbd9a55-c400-4181-a505-28df9c93e4ce`. Local recovery `guild-forever-20261129/rowdys-rebels-assistant-release-recovery-20261129.zip` SHA-256 `f29088ceb4fa09e014d6191a37abd674e4409a76c9c6b666af61072f83a93875`.
+
 ## Guild Hall secure sign-in and Discord voice — November 29, 2026
 
 HTTP now redirects to HTTPS before the Guild Hall creates a session. A new leader sign-in passed. Rebel is live in Voice Chat, muted and deafened. Member microphone input remains unverified.
