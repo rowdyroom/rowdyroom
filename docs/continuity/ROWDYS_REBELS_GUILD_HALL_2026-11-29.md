@@ -98,3 +98,9 @@ The owner retested the corrected release in Discord Voice Chat and confirmed hea
 - Added live event counts and attendance, role breakdown and waitlist follow-ups, own-account RSVP and sync status on Guild Hall, and quest facts and linked-step follow-ups using the existing catalog. Discord returns aggregate event details and directs personal lookups to Guild Hall.
 - Verified all 68 handbook topics through the live Discord answer service. Guild Hall samples and both live routes passed roster, quest, event, and mixed-topic checks. A mixed-topic test used synthetic speech recognition and Rebel voice synthesis. No new physical microphone trial was performed for this release.
 - Review covered event privacy, quest ambiguity and follow-up memory, existing access, name lookup, gear, recipes, progression, and calendar regressions.
+
+## Item statistics and equipped gear follow-ups — November 29, 2026
+
+- Rebel remembers an exact item ID when an equipped result is unambiguous. Ask about the item in a follow-up or name an item, its ID, or a character and gear slot directly. Empty slots clear the item reference.
+- The live Forever item catalog provides base attributes, equip effects, armor, damage, speed and other listed properties. The spoken answer prioritizes the key stats and the text carries the fuller listing.
+- Verified live Discord and Guild Hall lookups and two synthetic spoken turns. Mr. Peave’s Healer’s Staff returned 12 stamina, 67 healing, 22 spell damage, 5 mana per five seconds and 20.8 damage per second. No new physical-microphone trial was performed.
