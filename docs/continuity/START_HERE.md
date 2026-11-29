@@ -1,3 +1,9 @@
+## Rowdys Rebels moderator and voice advice staged — November 29, 2026
+
+A local upgrade implements the guild advice and moderation commands and an opt-in voice workflow. Seven local checks passed, including local recognition and synthesis. The installed bot remains inactive pending its credential, confirmed access scopes and live tests.
+
+[Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/c1b18e301782bba83ac4d94d8648d5b611f73b23/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v4 SHA-256 `96de8d039ebb3cff33d43f0e9094594568cf80ebacc8b00e0d0bd8239fdb73c5`. Check run `f020c8d6-8a61-4c72-a9e2-ceba7e768bb0`. Local recovery `guild-forever-20261129`; upgrade archive SHA-256 `842c3e32f5abc50bf139ba683a5080b71f0c503e0dad066bfd7de76178e284a2`. Next: bot credential generation and live checks.
+
 ## Rowdys Rebels Discord app installed — November 29, 2026
 
 The guild bot was added to the verified Discord server. Its two approved channel links are live on the members-only Guild Hall Discord page. Message snapshots require the initial bot credential and a live refresh test. Blizzard data remains available through the existing armory snapshot.
