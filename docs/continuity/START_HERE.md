@@ -1,3 +1,9 @@
+## Rebel profession rankings and live guild schedule — November 29, 2026
+
+Rebel answers highest-skill and leaderboard questions from a dated profession snapshot. The PC worker refreshes the snapshot, and schedule answers come from the live Guild Hall calendar.
+
+[Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/cdea7a0e972e8d52d685d72ad7caf02d5e2f9201/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v13 SHA-256 `fa8349ea27e98d4c6569409f803efa88f1307cbb77261a04108da7acb93351f7`. Check run `64dd4ecf-74c3-4417-95f3-0f4e2e0b579c`. Local recovery `guild-forever-20261129/rowdys-rebels-guild-answers-recovery-20261129.zip` SHA-256 `a66b20cbf5beb45bf4e4154b1d242903550c5a5bad322c07bc0add89b85487b4`.
+
 ## Guild-wide Rebel roster lookup — November 29, 2026
 
 The live shared lookup accepts spoken name variations and refreshes its roster from the verified public armory. It offers a choice when more than one character matches.
