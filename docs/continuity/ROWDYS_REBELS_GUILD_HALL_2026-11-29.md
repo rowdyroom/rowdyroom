@@ -91,3 +91,10 @@ Routine replies lead with the requested result. Coverage is available when reque
 The corrected build passed live answer-route tests and a synthetic speech loop for the exact questions. It produced 12 blacksmiths, 1 engineer and 13 paladins, with all three answers in the compound audio and no coverage boilerplate. The first owner microphone attempt before the correction received a generic reply.
 
 The owner retested the corrected release in Discord Voice Chat and confirmed hearing all three counts. The service log shows three completed wake, capture, recognition, and playback turns after the release.
+
+## Expanded guild handbook and live lookups — November 29, 2026
+
+- Added 68 distinct help topics for membership and access, Game Sync and profiles, events, communication, Rebel controls, and gameplay. Both surfaces share one catalog and return short answers with a relevant link when one is available.
+- Added live event counts and attendance, role breakdown and waitlist follow-ups, own-account RSVP and sync status on Guild Hall, and quest facts and linked-step follow-ups using the existing catalog. Discord returns aggregate event details and directs personal lookups to Guild Hall.
+- Verified all 68 handbook topics through the live Discord answer service. Guild Hall samples and both live routes passed roster, quest, event, and mixed-topic checks. A mixed-topic test used synthetic speech recognition and Rebel voice synthesis. No new physical microphone trial was performed for this release.
+- Review covered event privacy, quest ambiguity and follow-up memory, existing access, name lookup, gear, recipes, progression, and calendar regressions.
