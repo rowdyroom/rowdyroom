@@ -1,3 +1,8 @@
+## 2026-11-29 — Rebel handbook and data-backed follow-ups
+
+- Added 68 tested topics and live guild event, attendance, personal sync and quest lookups.
+- Rechecked earlier guild workflows, access boundaries, mixed-topic replies and speech output. Updated quest memory to follow the new step.
+
 ## 2026-11-29 — Rebel concise replies and speech recovery
 
 - Removed routine coverage and narration filler from replies. Added a short clarification and a local vocabulary retry when a spoken roster question fails to resolve.
