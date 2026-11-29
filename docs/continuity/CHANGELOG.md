@@ -1,3 +1,7 @@
+## 2026-11-29 — Guild Hall sign-in and Rebel voice
+
+Verified the HTTP-to-HTTPS redirect and fresh Guild Hall leader sign-in. Rebel joined Voice Chat muted and deafened.
+
 ## 2026-11-29 — Rebel Guild Member role repaired
 
 Verified live addition and removal of the non-privileged role using Rebel itself. The bot restarted and refreshed member chat snapshots. [Guild Hall update](ROWDYS_REBELS_GUILD_HALL_2026-11-29.md).
