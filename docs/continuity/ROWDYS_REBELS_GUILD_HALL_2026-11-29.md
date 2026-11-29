@@ -45,3 +45,7 @@ Members can say Hey Rebel in Voice Chat, wait for the tone, and ask a question. 
 ## Guild-wide roster matching — November 29, 2026
 
 The shared Rebel lookup refreshes its roster from the current public guild armory and handles spoken and typed name variants. It asks for clarification when multiple roster entries fit. Eight production cases and a signed-in widget lookup passed.
+
+## Profession rankings and guild schedule answers — November 29, 2026
+
+Rebel ranks published profession skill numerically, handles ties, and reports source coverage. A recurring worker refresh supplies the snapshot. Guild schedule questions use actual activities, capacity and waitlist data. Live lookups and the worker refresh passed, along with local tests for full and open activities.
