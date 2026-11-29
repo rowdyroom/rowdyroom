@@ -31,3 +31,5 @@ Guild Hall sends HTTP requests to HTTPS before starting a sign-in session. The r
 Guild Hall now has a bottom-right Rebel launcher. Approved members can ask by typing or using their microphone and can read or hear replies. The same assistant supports Guild Hall and Forever guidance, declared crafting services, dated profession results, and public armory gear lookups. Crafting offers are edited in My Character. Discord returns only offers members chose to share there.
 
 Rebel answered an approved synthetic microphone question in the same Discord Voice Chat. The production website accepted a synthetic WebM recording, transcribed it on the local worker, returned playable audio in Rebel’s upgraded voice, and cleared the one-time results. Applications require 21+ self-confirmation and display the confirmation to officers.
+
+A subsequent live push-to-talk test recognized the request, played the correct answer with the new voice, and returned Rebel to its muted and deafened idle state in Voice Chat.
