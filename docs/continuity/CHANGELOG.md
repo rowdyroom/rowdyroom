@@ -1,3 +1,7 @@
+## 2026-11-29 — Guild moderator and voice advice staged
+
+Seven local command-policy and voice checks passed. Bot credential, server permissions and live Discord tests are pending.
+
 ## 2026-11-29 — Discord app installed and channel links enabled
 
 Verified the guild bot installation and added two direct Discord links on the members-only site. Message snapshots still require the initial bot credential and live verification.
