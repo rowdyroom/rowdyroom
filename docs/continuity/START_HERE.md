@@ -1,3 +1,9 @@
+## Rebel spoken names and stop controls — November 29, 2026
+
+Live audio lookups recognized two previously problematic names. Members can clarify by spelling a name. Discord and Guild Hall now have stop controls. The physical Discord interruption remains untested.
+
+[Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/cbb128a6b6874ccd955034d59336bbd9798d5ddf/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v17 SHA-256 `9f34373f174a35df5951542131d95211d9dec778d3a4ab95aba0535416f3bbbf`. Check run `349d5590-eb41-4a8e-825a-8329d8b09862`. Recovery `guild-forever-20261129/rowdys-rebels-voice-controls-recovery-20261129.zip` SHA-256 `0e4bf67cab84af80dd2dacafff941e858b4f03f912f4e55e95d334a5599ced31`.
+
 ## Simplified Rebel Game Sync setup — November 29, 2026
 
 The signed-in setup page gives Windows members one download and Mac members one Terminal command. Windows install and upload passed in a disposable test. Mac install remains untested. Rebel posted the live setup link in Discord.
