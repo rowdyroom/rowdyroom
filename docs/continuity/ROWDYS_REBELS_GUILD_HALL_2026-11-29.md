@@ -83,3 +83,9 @@ The owner confirmed both physical checks worked in Discord. The interruption was
 - Rebel understands guild class counts, rankings, comparisons, class breakdowns, exact levels and level ranges. Class or level can narrow a profession query. Class results use the current roster and profession results use the armory skill snapshot.
 - Rank limits and ties use the same calculation across classes and professions. Questions and follow-ups can mix those topics within one turn.
 - Discord listens for up to 20 seconds and gives longer replies time to finish. The production Discord and Guild Hall answer routes passed. The exact blacksmith, engineer follow-up and three-part questions also passed synthetic speech recognition and synthesis against the live guild data.
+
+### Short answers and spoken-query recovery
+
+Routine replies lead with the requested result. Coverage is available when requested. Rebel no longer reads a generic guide list or chat-placement filler when it cannot match a question. Roster questions accept split speech tokens, and Discord retries the same audio locally with the shared class and profession vocabulary when it needs clarification. No transcript is kept for this retry.
+
+The corrected build passed live answer-route tests and a synthetic speech loop for the exact questions. It produced 12 blacksmiths, 1 engineer and 13 paladins, with all three answers in the compound audio and no coverage boilerplate. The first owner microphone attempt before the correction received a generic reply.
