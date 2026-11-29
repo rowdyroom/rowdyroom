@@ -1,3 +1,7 @@
+## 2026-11-29 — Rebel profession rankings and guild schedule answers
+
+Verified live highest-skill questions, refreshed profession profiles, and calendar answers. [Guild Hall notes](ROWDYS_REBELS_GUILD_HALL_2026-11-29.md).
+
 ## 2026-11-29 — Guild-wide Rebel roster lookup
 
 Verified refreshed roster lookups, joined or split names, accents, a mistyped name, and ambiguity handling. [Guild Hall notes](ROWDYS_REBELS_GUILD_HALL_2026-11-29.md).
