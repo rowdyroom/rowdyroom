@@ -1,3 +1,7 @@
+## 2026-11-29 — Discord app installed and channel links enabled
+
+Verified the guild bot installation and added two direct Discord links on the members-only site. Message snapshots still require the initial bot credential and live verification.
+
 ## 2026-11-29 — Owner access and roster activation
 
 Verified live guild leader access and opened applications. Imported and verified 59 characters in the private roster. Discord and direct Blizzard sync still require provider authentication. [Guild Hall launch record](ROWDYS_REBELS_GUILD_HALL_2026-11-29.md).
