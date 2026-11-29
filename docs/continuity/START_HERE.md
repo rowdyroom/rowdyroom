@@ -1,8 +1,8 @@
 ## Rebel live Discord interruption repair — November 29, 2026
 
-After a live report that stop and a character name were missed, the bot now listens for interruption directly on the requesting member’s voice packets. Decoded-audio Stop and Halt tests passed. A new physical trial is pending.
+After a live report that stop and a character name were missed, the bot now listens for interruption directly on the requesting member’s voice packets. Decoded-audio Stop and Halt tests passed. The owner confirmed both checks in Discord. The worker log did not independently record the stop.
 
-[Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/4d619d43c6ddd9eb791ad69bef939ef353254143/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v18 SHA-256 `c4414a52303b15f6121b568dbb3eaf3630309b8ad655f14bc3149c86dac199f3`. Check `c61cccc4-4826-427f-a306-3805fab494df`. Recovery `guild-forever-20261129/rebel-live-voice-repair-20261129.zip` SHA-256 `2428790c8ba4f8e59543ddaa2f424b5b180c2700c1f59c5002bc27b16e75a22c`.
+[Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/74bd4fdf82371f8a0ef796c58346c7ad8c3d8ea1/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v19 SHA-256 `97241335118e8f3c73e2ba4bb4201a9c8364afb60fceb889c8ac9e7429939af9`. Check `c61cccc4-4826-427f-a306-3805fab494df`. Recovery `guild-forever-20261129/rebel-live-voice-repair-20261129.zip` SHA-256 `2428790c8ba4f8e59543ddaa2f424b5b180c2700c1f59c5002bc27b16e75a22c`.
 
 ## Rebel spoken names and stop controls — November 29, 2026
 
