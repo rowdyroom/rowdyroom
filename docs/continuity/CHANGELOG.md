@@ -1,3 +1,8 @@
+## 2026-11-29 — Rowdys Rebels recruitment and alert follow-up
+
+- Verified five public recruiting placements and one in-game General message. Each directs applicants to Guild Hall.
+- Confirmed an automatic Rebel DM from a live test application and cleared the test from the queue.
+
 ## 2026-11-29 — Private Rebel application alerts
 
 - New valid Guild Hall applications now trigger a private Rebel DM with the Officers link. Application details remain in Guild Hall.
