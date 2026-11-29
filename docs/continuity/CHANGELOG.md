@@ -1,3 +1,7 @@
+## 2026-11-29 — Owner access and roster activation
+
+Verified live guild leader access and opened applications. Imported and verified 59 characters in the private roster. Discord and direct Blizzard sync still require provider authentication. [Guild Hall launch record](ROWDYS_REBELS_GUILD_HALL_2026-11-29.md).
+
 ## 2026-11-29 — Rowdys Rebels Guild Hall published
 
 The public site launched at [rowdyroom.site/forever](https://rowdyroom.site/forever/). The production public route and sign-in gate were checked. Guild leader setup, a live roster refresh, and Discord setup remain pending. [Launch and recovery record](ROWDYS_REBELS_GUILD_HALL_2026-11-29.md).
