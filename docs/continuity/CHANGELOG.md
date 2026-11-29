@@ -1,3 +1,9 @@
+## 2026-11-29 — Rebel follow-ups and guild profession totals
+
+- Added two-minute per-member or per-tab context and up to four questions per turn.
+- Added guild profession counts, rankings, comparisons, shared professions and skill filters. Counts disclose armory coverage.
+- Live Guild Hall and Discord backend checks passed. Existing character, recipe, gear and scheduling regressions passed locally.
+
 ## 2026-11-29 — Rebel profession rankings and guild schedule answers
 
 ## 2026-11-29 — Rebel live voice repair
