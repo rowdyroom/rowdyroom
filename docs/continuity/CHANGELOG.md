@@ -1,5 +1,10 @@
 ## 2026-11-29 — Rebel profession rankings and guild schedule answers
 
+## 2026-11-29 — Rebel recipe materials
+
+- Deployed Forever crafting and enchant reagent quantities, acquisition sources, and exact listed crafter lookup across Guild Hall and the Discord backend. Learned recipe and quest profile sync remain unconnected.
+
+
 Verified live highest-skill questions, refreshed profession profiles, and calendar answers. [Guild Hall notes](ROWDYS_REBELS_GUILD_HALL_2026-11-29.md).
 
 ## 2026-11-29 — Guild-wide Rebel roster lookup
