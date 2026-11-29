@@ -1,3 +1,9 @@
+## Rowdys Rebels Guild Hall active — November 29, 2026
+
+The guild leader account and website applications are active at [rowdyroom.site/forever](https://rowdyroom.site/forever/). The member-only roster now shows 59 real characters from the US armory snapshot. Direct Blizzard refresh and Discord channel snapshots await authenticated provider setup.
+
+[Launch and follow-up record](https://github.com/rowdyroom/rowdyroom/blob/73f3d50738d14623c36c36f6ae28e103b9bcd0a3/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129` (unmerged). Protected record `site/rowdys-rebels-guild-2026-11-29` v2, SHA-256 `908675ac218b02783799cc98aa1166c190001204de6def936e0fc76d83bed075`. Check run `d24acc05-f481-4929-a51a-1f2aa79b9a98`. Local recovery package `guild-forever-20261129`; roster update archive SHA-256 `7790d195a9b80efb8703593a6b8f2a3bcef36d2bb154b76b844cee729c84f63e`. Next: owner sign-in to the two developer portals, then verify the connections.
+
 ## Rowdys Rebels Guild Hall live — November 29, 2026
 
 The World of Warcraft Forever guild homepage is live at [rowdyroom.site/forever](https://rowdyroom.site/forever/). The public homepage and member sign-in gate were verified in production. Local checks verified the application, officer approval, roster, character profiles, raid signups, group finder, and boards. The guild leader still needs to claim the site, after which the Discord and Blizzard connections can be tested with real guild data.
