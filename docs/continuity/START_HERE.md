@@ -1,3 +1,9 @@
+## Rowdys Rebels recruiting placements — November 29, 2026
+
+Five public listings and one in-game General message are verified. Use the [listing permalinks](https://github.com/rowdyroom/rowdyroom/blob/a1428febf3751507ee293467d63ed8db5d3a61d4/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md#public-recruitment-placements--november-29-2026) in the guild record on `codex/forever-guild-20261129`. Blizzard forum posting remained restricted for the active session. A live test application triggered its automatic DM and was cleared from the queue.
+
+Protected record `site/rowdys-rebels-guild-2026-11-29` v26, SHA-256 `023193f6e6c8b71fe5660c55a3a312b2f75c9a53862474427485ce50d0ad3d21`. Checks `4422cc7c-4f30-4333-9966-9d7f3442568a`. Local evidence is indexed in the guild deployment log.
+
 ## Private Rebel application alerts — November 29, 2026
 
 New Guild Hall applications trigger a private Discord DM from Rebel with the Officers link. Application details stay on Guild Hall. A production test DM and authorized sign-in return both passed.
