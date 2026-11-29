@@ -1,3 +1,9 @@
+## Rebel online and legacy Discord integrations retired — November 29, 2026
+
+Private chat snapshots, typed advice, moderator owner protection, and voice playback passed live. Removed the old streaming integrations at the owner's direction. Live member microphone input and role assignment remain open.
+
+[Guild Hall activation](https://github.com/rowdyroom/rowdyroom/blob/29e168b6713be6438c5f83f694a4df9281e67ed3/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v5 SHA-256 `692a2fd1ef14df5997b138b1b94bf6720d5cfc085ad5d23b6acb23ce69ca0225`. Check run `4b8c76a5-a4cb-4a4e-9927-673c6c3f6738`. Recovery archive SHA-256 `fc645a4fe33d84b9d54ede060e9c45357449329743713a7c8fe5a7a5c355ad83`.
+
 ## Rowdys Rebels moderator and voice advice staged — November 29, 2026
 
 A local upgrade implements the guild advice and moderation commands and an opt-in voice workflow. Seven local checks passed, including local recognition and synthesis. The installed bot remains inactive pending its credential, confirmed access scopes and live tests.
