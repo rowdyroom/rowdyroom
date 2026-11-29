@@ -104,3 +104,9 @@ The owner retested the corrected release in Discord Voice Chat and confirmed hea
 - Rebel remembers an exact item ID when an equipped result is unambiguous. Ask about the item in a follow-up or name an item, its ID, or a character and gear slot directly. Empty slots clear the item reference.
 - The live Forever item catalog provides base attributes, equip effects, armor, damage, speed and other listed properties. The spoken answer prioritizes the key stats and the text carries the fuller listing.
 - Verified live Discord and Guild Hall lookups and two synthetic spoken turns. Mr. Peave’s Healer’s Staff returned 12 stamina, 67 healing, 22 spell damage, 5 mana per five seconds and 20.8 damage per second. No new physical-microphone trial was performed.
+
+## Private application alerts — November 29, 2026
+
+- New online applications trigger a private Rebel DM to the verified guild owner with a link to Officers. The DM contains no applicant details.
+- The alert is queued with the application and sent after submission. Pending delivery retries are processed during the existing Discord refresh. The Officers link resumes the authorized view after sign-in.
+- Local application, queue and access tests passed. Discord API readback verified one labeled test DM from the production Guild Hall send path. No test application was created in production.
