@@ -17,3 +17,7 @@ A local upgrade adds staff-triggered timeouts, allowlisted role assignment, type
 Rebel is live with a custom avatar. Both selected Discord channels refresh on the private Guild Hall while the PC worker is online. An anonymous access check, private typed reply, owner protection during the moderation test, and spoken playback in the advice channel passed. Seven local checks passed, including speech recognition. Live member-microphone input and a live role assignment remain open at this checkpoint.
 
 The owner approved retirement of the legacy streaming integrations. Discord confirmed that these integrations and their managed roles were removed. The guild’s chat and voice features remain available.
+
+## Guild Member role repair — November 29, 2026
+
+Rebel can now manage the zero-permission Guild Member role. A live Discord add-and-remove test passed on the bot itself. The prior empty role was kept under an unused label for recovery. The restarted worker registered all five commands and refreshed the approved chat snapshots. Live member microphone input remains unverified.
