@@ -77,3 +77,9 @@ The owner confirmed both physical checks worked in Discord. The interruption was
 - Rebel keeps a subject in memory for two minutes of inactivity, scoped to each Discord member or signed-in Guild Hall tab. Members can say “New topic” to clear it. A single turn can contain up to four questions.
 - Rebel counts current guild characters with an armory profession, compares professions, and ranks the most or least common. Rankings default to primary professions. Members can include secondary professions, ask how many characters know both skills, or specify a minimum skill level. Ties are shown at the cutoff. Counts include coverage.
 - Authenticated live Guild Hall and Discord backend checks verified two independent character follow-ups, reset, a three-part recipe, a profession comparison and ranking in the same turn, and a profession follow-up. Local regression tests also covered duplicate records, departed characters, and missing profiles. The running Discord worker registered nine commands.
+
+## Broader roster questions and longer voice turns — November 29, 2026
+
+- Rebel understands guild class counts, rankings, comparisons, class breakdowns, exact levels and level ranges. Class or level can narrow a profession query. Class results use the current roster and profession results use the armory skill snapshot.
+- Rank limits and ties use the same calculation across classes and professions. Questions and follow-ups can mix those topics within one turn.
+- Discord listens for up to 20 seconds and gives longer replies time to finish. The production Discord and Guild Hall answer routes passed. The exact blacksmith, engineer follow-up and three-part questions also passed synthetic speech recognition and synthesis against the live guild data.
