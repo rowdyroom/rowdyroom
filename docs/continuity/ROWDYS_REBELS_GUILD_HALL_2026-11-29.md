@@ -49,3 +49,7 @@ The shared Rebel lookup refreshes its roster from the current public guild armor
 ## Profession rankings and guild schedule answers — November 29, 2026
 
 Rebel ranks published profession skill numerically, handles ties, and reports source coverage. A recurring worker refresh supplies the snapshot. Guild schedule questions use actual activities, capacity and waitlist data. Live lookups and the worker refresh passed, along with local tests for full and open activities.
+
+## Recipe materials and sources — November 29, 2026
+
+Rebel uses the attributed Azebott Forever catalog to answer recipe and enchant questions with reagent quantities, acquisition sources, tools, and recipe unlocks where available. Listed guild crafters retain their existing sharing rules. Published profession skill can suggest whom to ask when no exact craft is listed. The live Guild Hall and Discord lookup passed Runecloth Bag and Minor Speed checks. Learned-recipe and quest progress sync remain unconnected.
