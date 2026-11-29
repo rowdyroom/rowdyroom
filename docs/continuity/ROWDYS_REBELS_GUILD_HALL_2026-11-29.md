@@ -121,6 +121,9 @@ The guild is recruiting on the North America Normal ruleset as a 21+ Horde guild
 - [r/wowforever recruitment thread](https://www.reddit.com/r/wowforever/comments/1y6398e/comment/19te0dvy56ydh/)
 - [r/wowguilds](https://www.reddit.com/r/wowguilds/comments/1y8sbh3/naforevernormalhorde_rowdys_rebels_21_leveling/)
 
-One in-game listing was verified in Durotar General. The Blizzard forum displayed posting restrictions for the signed-in session. WoW Forever Tools and ForeverMeta required their own sign-ins.
+- [ForeverMeta](https://forevermeta.me/en/guilds/rowdys-rebels-us-kfzp)
+- [WoW Forever Tools guild board](https://wowforever.tools/lfg/guilds). The verified Tools card is active through December 13 and directs players to find the guild in game because the site disallows external links.
+
+One in-game listing was verified in Durotar General. The Blizzard forum still shows the subscription and level requirements after a refreshed sign-in and shows no eligible character for the account.
 
 A separate production application-form test confirmed one automatic private Rebel DM and zero pending entries after the disposable application was declined.
