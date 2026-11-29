@@ -1,3 +1,9 @@
+## Guild-wide Rebel roster lookup — November 29, 2026
+
+The live shared lookup accepts spoken name variations and refreshes its roster from the verified public armory. It offers a choice when more than one character matches.
+
+[Guild Hall update](https://github.com/rowdyroom/rowdyroom/blob/5b10eb5260adab6996e987ccb12518b49743b840/docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md) on `codex/forever-guild-20261129`. Protected record `site/rowdys-rebels-guild-2026-11-29` v12 SHA-256 `c5f1e463e86b6d6a5f5b3e58e17c02744a29212cf8cfed8a29634934d5557bcd`. Check run `ce41e8f5-506a-4978-b152-4992dd5eecfe`. Verified release `guild-forever-20261129/rowdys-rebels-roster-lookup-20261129.zip` SHA-256 `9a4e026281dbaeeae88bb2bc199971652c49e80f9b1de75828ee922db2d4f631`.
+
 ## Automatic Hey Rebel in Voice Chat — November 29, 2026
 
 Members can say Hey Rebel, wait for the tone and ask a question. The automatic wake request and spoken reply passed live. Discord displays a channel notice and offers a lasting personal exclusion.
