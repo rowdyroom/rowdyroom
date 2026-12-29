@@ -1,5 +1,13 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-29 — Rowdys Rebels leveling guide release
+
+Status: Live and verified; physical spoken playback remains untested.
+
+- Published character and profession guides with pinned index posts and existing quick links.
+- Reused the same source-linked catalog for Rebel's natural-language voice/text guidance; no new permissions. 448 regressions, 16 installed guide tests and nine health checks passed.
+- Authoritative guild branch commit `4fafb548bb738a7a7fdb08d109e76217a21b324f`; private v28/history 9491; continuity checks and recovery archive are referenced in START_HERE.
+
 ## 2026-08-08 — RR Chat Repair V6 issued
 
 Status: V6 is cumulative, source/package verified, and awaiting live Windows installation and physical microphone proof.
