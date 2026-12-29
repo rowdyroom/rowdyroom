@@ -127,3 +127,10 @@ The guild is recruiting on the North America Normal ruleset as a 21+ Horde guild
 One in-game listing was verified in Durotar General. The Blizzard forum still shows the subscription and level requirements after a refreshed sign-in and shows no eligible character for the account.
 
 A separate production application-form test confirmed one automatic private Rebel DM and zero pending entries after the disposable application was declined.
+
+## Character and profession leveling guides — December 29, 2026
+
+- Two dedicated Discord guide channels are live beneath Raid Guides, with ten curated, source-linked posts, pinned starting guides and links from the existing guild quick-links post. No permission changes.
+- Character guidance covers Horde 1–60 routes, dungeons, nine classes and Legacy milestones. Profession guidance covers twelve professions, detailed Alchemy and Enchanting 1–225 plans and shopping lists, skill/trainer requirements, Legacy points, and linked 1–300 routes.
+- Rebel uses one read-only guide catalog for natural questions and the existing `/advice` command. The installed guide routes passed 16 tests; all 448 regression tests and nine health checks passed after the idle-only restart. Deployed code and calendar sync verified; physical microphone playback has not been tested.
+- Recovery: dated local deployment receipt and rollback archive preserved in the protected release record. No external contacts, new permission grants or player-record mutations.
