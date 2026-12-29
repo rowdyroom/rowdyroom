@@ -1,5 +1,13 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-29 — Advanced guide library and private coaching release
+
+Status: Live and verified; physical voice and real member profile/log untested.
+
+- Added one consolidated guide channel with 82 entries in 29 verified posts covering dungeons, level-60 builds, economy, reputation and Legacy. Linked it from the existing pinned directory.
+- Rebel now reads the guide catalog and offers private, consent-only own-log event coaching and own-profile progression planning. No new account access, bots or subscriptions. 558 regression, 110 installed and 13 isolated HTTP auth tests passed; all nine health checks green.
+- Public authority commit `b34e08abc02d4ae86acaab4713416dc41340ff31`; private v29/history 9492; restricted recovery and warnings referenced in START_HERE.
+
 ## 2026-12-29 — Rowdys Rebels leveling guide release
 
 Status: Live and verified; physical spoken playback remains untested.
