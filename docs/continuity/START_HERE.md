@@ -6,6 +6,13 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
+## 2026-12-29 — Rowdys Rebels advanced guides and private coaching (live)
+
+- Authoritative guild record: `docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md` on `codex/forever-guild-20261129`, commit `b34e08abc02d4ae86acaab4713416dc41340ff31`. 82 source-linked entries, 29 verified posts in one new guide channel, pinned existing directory link; six features deployed, 558 regression, 110 installed targeted, 13 isolated auth tests and nine health checks passed. Live release, not a merge.
+- Protected record `site/rowdys-rebels-guild-2026-11-29` v29, history 9492, SHA-256 `2b8974686a6034989d185c05cd18314927fa81790afbd3060b9211617197163e`; continuity run `b0fa3225-0aec-490b-91db-04ffc9b3c5ad` (four passes, two warnings).
+- Dated restricted recovery archive `advanced-guide-library-release-20261229-verified.zip`, SHA-256 `C317F8784CCEBE0B81074876239888B6D36C0B9A5AA848418973082E735151EF`; includes release, rollback and verified publication evidence. Protected record identifies storage location.
+- Next safe action: observe ordinary requested physical voice and voluntarily submitted real-format own-character log when available. Recovery required: real profile/log and microphone not tested; index pin rejected without extra access, existing pinned directory links directly to the channel. Do not grant additional permissions solely for the optional pin.
+
 ## 2026-12-29 — Rowdys Rebels leveling guides (live)
 
 - Authoritative guild record: `docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md` on `codex/forever-guild-20261129`, commit `4fafb548bb738a7a7fdb08d109e76217a21b324f`. Two guide channels, ten posts, two pins, shared Rebel guide catalog; all 448 regression tests and nine health checks passed. This is a live Discord release, not a merge of the guild branch.
