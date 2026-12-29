@@ -1,10 +1,17 @@
 # Rowdy Room Continuity — START HERE
 
 **Status:** Active public-safe breadcrumb root  
-**Last updated:** 2026-08-08  
+**Last updated:** 2026-12-29  
 **Owner:** Roger Jamsek
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
+
+## 2026-12-29 — Rowdys Rebels leveling guides (live)
+
+- Authoritative guild record: `docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md` on `codex/forever-guild-20261129`, commit `4fafb548bb738a7a7fdb08d109e76217a21b324f`. Two guide channels, ten posts, two pins, shared Rebel guide catalog; all 448 regression tests and nine health checks passed. This is a live Discord release, not a merge of the guild branch.
+- Protected record `site/rowdys-rebels-guild-2026-11-29` v28, history 9491, SHA-256 `6f60b9b1019bbc34c50f3f3d530d14f1d3d6881b5c288599182f8cd6252651c0`; continuity run `8ab31cda-886d-4bf0-9ad9-436266f1ce53` (three passes; physical voice warning).
+- Dated private recovery package `leveling-guide-release-20261229.zip`, SHA-256 `4B83B76688A9ED847E77EE3B491E10FF92E0DDBDD56CF9BECF50BFF7812E158F`, contains original/candidate files and verification and rollback evidence; protected record identifies its location.
+- Next safe action: observe an ordinary requested live spoken guide answer when convenient. Recovery required: physical spoken interaction not yet verified; no further configuration change needed.
 
 ## 2026-08-08 — RR Chat Repair V6
 
