@@ -539,3 +539,12 @@ Status: Implemented with equipment recovery still open.
 
 
 
+
+
+## 2026-12-29 — Rowdys Rebels public event signup recovery (live)
+
+- Guild authority: `docs/continuity/ROWDYS_REBELS_GUILD_HALL_2026-11-29.md` on `codex/forever-guild-20261129`, commit `0cd7b5ebe5f2ac387d2fa5b413101d5e11c01070`. Public signup session recovery, retry guidance and unchanged access and RSVP checks; exact hosted three-file readback, isolated actual RSVP tests and live read-only preview passed.
+- Protected record `site/rowdys-rebels-guild-2026-11-29` v30, history 9493, SHA-256 `ca78f606f3d2982c97ef5bfd0019bb8d9c094d0719c1612fb126fe8faea196ba`; check `b44e54ae-24e9-46e5-b606-633f9566bbe6` (five pass, one warning).
+- Dated private recovery archive `signup-session-release-20261229-verified.zip`, SHA-256 `dda3f59cc5788e68948af18633258a159b84d952d5f119731d862659abe692c1`; contains exact before/after source archives, tests, patch and evidence. Protected record identifies location.
+- Recovery required: original affected browser session and actual member retry not observed. Next safe action: retry the public calendar with full in-game name and cookies enabled; no live signup was created for testing and no access was broadened.
+
