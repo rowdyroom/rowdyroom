@@ -1,9 +1,9 @@
 # Rowdy Room Session Manifest
 
-**Manifest version:** 15  
-**Updated:** 2026-08-08  
+**Manifest version:** 16  
+**Updated:** 2026-12-29  
 **Branch:** `agent/rowdy-room-continuity`  
-**Authority checkpoint commit:** `d51e66e7248f9a1b48ff8327d75649cf47afa35e`
+**Authority checkpoint commit:** `0608d6064349b2c26b563629e3bde6ef5dfe812f`
 
 Use this compact file for ordinary continuations in a verified session. If the manifest version and applicable authority versions match the session state, do not reload unchanged full documents. Load only new mission events and task-relevant records.
 
@@ -13,9 +13,9 @@ Force a full applicable reload for a new session, compaction, reconstruction, co
 |---|---:|---|
 | `docs/ROWDY_ROOM_OPERATOR_LAW.md` | 2.0 | `024f0af02bc3c8e7ac7abe4b638363ebe4981dc5` |
 | `docs/ROWDY_ROOM_BIBLE.md` | 1.1 | `a9fde5c6f17e88b63ab390a6e839cfb6b7bce214` |
-| `docs/continuity/START_HERE.md` | 3.4 | `ef769356494b28acf37f3d650fd39e9362f30118` |
+| `docs/continuity/START_HERE.md` | 3.5 | `ae060fd8e245e11e903312838a3778f6d2022be1` |
 | `docs/continuity/CURRENT_STATE.md` | 2026-08-07.4 | `1c087a3ef3ecf2269b3ef14605ae752fe1a0a86c` |
-| `docs/continuity/CHANGELOG.md` | 2026-08-08.2 | `40c83cb63f8a8fdfff7db08dc72be82cd7cdc8b7` |
+| `docs/continuity/CHANGELOG.md` | 2026-12-29.1 | `97f4ea00e0ac44870b85a56d85520393c823712e` |
 | `docs/continuity/CONTINUITY_RUNBOOK.md` | 2.0 | `d785f58138df8a5e5fd92903f78de422aa594670` |
 | `docs/continuity/ASSISTANT_FOUNDRY_LEARNING_LAW.md` | 1.1 | `9ae444c431a1076206c0fcad60c265bf0d609194` |
 | `docs/continuity/RACC_CUSTOMIZER_AND_COMMUNICATION_HUB.md` | 2026-08-08.2 | `07310f1d0c86808815315f06409f67e3aa8ef04c` |
