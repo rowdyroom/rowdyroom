@@ -6,6 +6,11 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
+## 2026-12-31 — Owner-selected local video narration profile
+
+- Owner selected a reusable local video narration profile and accepted a normal-spelling Rolla pronunciation test. This selection applies to video narration only; it does not change live assistant-call voice or waive actual final-media QA, rights, production and publication gates. No cloud upload of the reference or broader use. Keep voice materials and exact evidence in protected records. [Pronunciation and video law](../ROWDY_ROOM_OPERATOR_LAW.md#rolla-missouri-pronunciation), continuity branch.
+- Protected `psyche/normal-chat-video-workflow-2026-11-21` v8/history9729 SHA-256 `9c581a3113e3d06b1249b6e4b45e7b020f3a7a196ef9678410d9af6fd6781958`; prior v7 retained. Local private recovery SHA-256 `2214d5318f558206115cd0ed8faca765c6511b3e5eba5bda7fde6d9f8d0cecad`. Next: load the protected owner-selected profile for appropriate videos; listen to the actual final pronunciation and preserve independent production QA. No generation or deployment from this save.
+
 ## 2026-12-31 — Correct Rolla pronunciation (owner clarification supersedes earlier cue)
 
 - [Rolla, Missouri pronunciation](../ROWDY_ROOM_OPERATOR_LAW.md#rolla-missouri-pronunciation), Operator Law v2.4 continuity branch commit `1b74377451a9a67a69770a6db5f34927b81cb75f`. Preferred cue **raa-luh**, caption **Rolla**, owner's actual spoken word in approved dry reference is ground truth. Normal spelling or authentic recorded word allowed when correct; actual spoken-media listening required before release. ASR spelling alone insufficient; targeted mispronunciation holds release. Installed video workflow skill verified. Unmerged.
