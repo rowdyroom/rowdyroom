@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — First public digital retail listing and free physical storefront
+
+Owner-approved premium After Dark listing active/public, digital ZIP verified (16.81 MB, 1,067 PNGs/941 distinct hashes); no physical device acceptance claimed. Store branding saved, read-only sales watch baseline zero. Free print storefront terms accepted with explicit selection, manual approvals configured, three physical drafts unpublished; owner payout setup, physical sample QA, personalized fields and precise fulfillment costs remain. Additional artwork and wholesale drafts held; no added charges, orders or revenue. Public authority `d589d75d02a2dabec6122b27cb58414c0a5018dc`; private v6/history9712, earlier versions preserved.
+
 ## 2026-12-31 — Retail premium candidates and market research
 
 Original premium icon candidate has 51 distinct actions, 1,067 packaged PNGs and 941 distinct file hashes; ZIP integrity verified. Private vector-derived print candidate and storefront brand kit staged; physical tests remain. Thirteen source-backed research options assessed; none fully cleared, specialist deadline failure explicitly retained. No extra spending or launch; public authority `c9edff0bf36b92900e03a1206f2bfa2b6967ada3`, protected v5/history9711 and prior versions retained.
