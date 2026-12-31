@@ -1,9 +1,9 @@
 # Rowdy Room Session Manifest
 
-**Manifest version:** 37  
+**Manifest version:** 38  
 **Updated:** 2026-12-31  
 **Branch:** `agent/rowdy-room-continuity`  
-**Authority checkpoint commit:** `fb3fae7c68732afb4044d4d23613e2f8b9d4efb2`
+**Authority checkpoint commit:** `9933c34bf7c3528239f59092d4de80c46d52e09b`
 
 Use this compact file for ordinary continuations in a verified session. If the manifest version and applicable authority versions match the session state, do not reload unchanged full documents. Load only new mission events and task-relevant records.
 
@@ -13,9 +13,9 @@ Force a full applicable reload for a new session, compaction, reconstruction, co
 |---|---:|---|
 | `docs/ROWDY_ROOM_OPERATOR_LAW.md` | 2.4 | `495aebfc306563338f4ed398c927ac345fc9515e` |
 | `docs/ROWDY_ROOM_BIBLE.md` | 1.1 | `a9fde5c6f17e88b63ab390a6e839cfb6b7bce214` |
-| `docs/continuity/START_HERE.md` | 3.26 | `692688fa3a6105690005f41a7de55afcc49692a2` |
+| `docs/continuity/START_HERE.md` | 3.27 | `3c343d313a0fe75c2bd5461eb4a5dc2023a7bc89` |
 | `docs/continuity/CURRENT_STATE.md` | 2026-08-07.4 | `1c087a3ef3ecf2269b3ef14605ae752fe1a0a86c` |
-| `docs/continuity/CHANGELOG.md` | 2026-12-31.19 | `0e05fad53a5fdc38a83beceabf062688673276b6` |
+| `docs/continuity/CHANGELOG.md` | 2026-12-31.20 | `66fd28ef53a3c2c68c5ce2a535cc8b3d7bc3e6df` |
 | `docs/continuity/PSYCHE_RETAIL_PILOTS_2026-12-31.md` | 1.11 | `2519c5e2001385bd17aa5e99f134996453871629` |
 | `docs/continuity/PSYCHE_FREELANCE_DEMAND_2026-12-31.md` | 1.3 | `14e28425bb5efebe58654f32de44d2c37ad28cf0` |
 | `docs/continuity/CONTINUITY_RUNBOOK.md` | 2.0 | `d785f58138df8a5e5fd92903f78de422aa594670` |
