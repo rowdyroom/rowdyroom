@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Owner selected local video narrator
+
+Reusable local-only voice profile selected by the owner for video narration and an ordinary-spelling Rolla test accepted. Exact model/profile/reference and test hashes are in protected production continuity v8/history9729, not the public repository. No live call voice change, wider use, cloud upload, production change or new spending; actual final spoken-media QA remains mandatory. Prior v7 retained.
+
 ## 2026-12-31 — Rolla cue clarified by owner
 
 Operator Law v2.4 supersedes the earlier RAH-luh phonetic cue with **raa-luh**. Owner's actual spoken Rolla in approved dry reference is ground truth; normal spelling or authentic recording permissible if correct. Visible spelling Rolla and actual audio QA/targeted hold remain. Public continuity branch commitment `1b74377451a9a67a69770a6db5f34927b81cb75f`; protected v8/history9728, installed video workflow skill exact readback. Earlier laws preserved; no generation/spend.
