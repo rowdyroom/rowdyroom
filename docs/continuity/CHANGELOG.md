@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Verified organic personalized puzzle posts
+
+Owner approved organic puzzle promotion; verified public TikTok and Facebook posts, AI/own-brand disclosures where applicable, no paid boost or expense. Native print manual order queue empty and read-only engagement monitoring added. Separate fee-saving program decision pending and supplier quote response awaiting. Public authority `ab1b201fe432ed491551d4df208727be8a661c36`, protected retail v12/history9719. Latest freelance routine read-only check recovered, no inbound/jobs/reservation; protected v5/history9720, public recovery authority unchanged.
+
 ## 2026-12-31 — Public personalized puzzle and freelance monitor recovery
 
 Owner approved launch; custom photo puzzle verified public with exact buyer photo upload/preview; prior physical drafts held. Facebook Page promotion public; TikTok submitted, under review/owner-only. No additional charge, order or revenue. Retail public commit `228785f00e03f7330a8e7041a08f0b6ad03b13db`, protected v11/history9717; private research v10 retained. Freelance diagnostic-only deployment passed 44 isolated tests, and two scheduled reads recovered; native dashboard no new catalog orders and bounded discovery no bid-ready lead. Public commit `6ff3f442a443e82dfefde77b27eb93e24977441c`, protected v4/history9718. Existing dormant admission and approved controls unchanged.
