@@ -6,6 +6,11 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
+## 2026-12-31 — Correct Rolla pronunciation (owner requirement)
+
+- [Rolla, Missouri pronunciation](../ROWDY_ROOM_OPERATOR_LAW.md#rolla-missouri-pronunciation), Operator Law v2.3 continuity branch commit `c9fe07094e04903470f09e7b8ed9b9aec613799d`. Say **RAH-luh**, caption **Rolla**, optionally use phonetic speech input. Actual spoken-media listening before release; ASR spelling alone insufficient. Mispronunciation is a targeted hold. Installed video workflow skill verified. Unmerged.
+- Protected `rowdy-room/law-and-breadcrumb-protocol` v7/history9727 SHA-256 `8ec736ff2bcd93e0bafdb54700fbcd0de72c51013eabb07dd06aa8492c1eb8b1`; prior v6 and video quality retained. Local private recovery SHA-256 `a0b1c4d787710d8d01044a7a7e3bc536956c2bd519e59b0b4012ce09fcb2665a`. Next: ensure actual audio QA validates the named city, not merely its transcript.
+
 ## 2026-12-31 — Do the available work first (owner reaffirmation)
 
 - [Do the Available Work First Law](../ROWDY_ROOM_OPERATOR_LAW.md#do-the-available-work-first-law), Operator Law v2.2, continuity branch commit `50f3f8b63f0a138d9e2b2b6e133a444a6fdb299b`. Exhaust relevant already-connected sources and supported routes for an authorized task; perform all available steps, do not request duplicated information or permission. Personal authentication, user-reserved actions and real blockers are the exception; retain all privacy/security/platform/approval gates. Unmerged.
