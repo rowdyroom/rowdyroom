@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Native sold-item evidence and narrow manager recovery
+
+Native completed-sales research recorded weak/mixed blanket comparables, noisy flag aggregates excluded, and no sold pouch results for selected query. No precise physical candidate approved; no new spend or publication. Narrow source-bound manager passed, browser proof pending at this checkpoint. Public authority `0e96da656dd616319034629281b1bb9f1af0af05`; protected v8/history9714; prior versions retained.
+
 ## 2026-12-31 — Retail payout verified and new product-selection hold
 
 Native print storefront payout onboarding complete; no actual payout, orders, paid samples or new spending. Owner clarified specific original physical products were not chosen: three native drafts and prior RC candidate all unpublished, RC deprioritized, and no paid samples planned. Offline personalized draft QA and a private second digital kit complete only as candidate work; new launches held pending owner selection, completed-sales/sell-through and exact costs/QA, and team repair/original work. Existing premium public digital listing unchanged. Public authority `ed85a501a30c70f8cb0de533b4cbda8d3705fb88`; protected v7/history9713, previous versions preserved.
