@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Public personalized puzzle and freelance monitor recovery
+
+Owner approved launch; custom photo puzzle verified public with exact buyer photo upload/preview; prior physical drafts held. Facebook Page promotion public; TikTok submitted, under review/owner-only. No additional charge, order or revenue. Retail public commit `228785f00e03f7330a8e7041a08f0b6ad03b13db`, protected v11/history9717; private research v10 retained. Freelance diagnostic-only deployment passed 44 isolated tests, and two scheduled reads recovered; native dashboard no new catalog orders and bounded discovery no bid-ready lead. Public commit `6ff3f442a443e82dfefde77b27eb93e24977441c`, protected v4/history9718. Existing dormant admission and approved controls unchanged.
+
 ## 2026-12-31 — Bounded browser route verified and payout timing independently sourced
 
 A focused browser consultation completed in addition to the already verified manager route; source capture blocked, research answer correctly unknown, official payout terms verified directly by coordinator. General/scheduled reliability not asserted. No change to retail product holds, no extra charge, no payout. Public authority `1973e027ac7d2dd904a967c000d9a86504fcb60a`, protected v9/history9715, v8 intermediate preserved.
