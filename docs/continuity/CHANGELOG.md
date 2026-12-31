@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Bounded browser route verified and payout timing independently sourced
+
+A focused browser consultation completed in addition to the already verified manager route; source capture blocked, research answer correctly unknown, official payout terms verified directly by coordinator. General/scheduled reliability not asserted. No change to retail product holds, no extra charge, no payout. Public authority `1973e027ac7d2dd904a967c000d9a86504fcb60a`, protected v9/history9715, v8 intermediate preserved.
+
 ## 2026-12-31 — Native sold-item evidence and narrow manager recovery
 
 Native completed-sales research recorded weak/mixed blanket comparables, noisy flag aggregates excluded, and no sold pouch results for selected query. No precise physical candidate approved; no new spend or publication. Narrow source-bound manager passed, browser proof pending at this checkpoint. Public authority `0e96da656dd616319034629281b1bb9f1af0af05`; protected v8/history9714; prior versions retained.
