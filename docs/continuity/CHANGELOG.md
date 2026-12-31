@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Affiliate showcase and desktop composer verified
+
+Owner added one verified eligible product; desktop showcase and temporary product-anchor/paid-partnership disclosure test verified. Temporary composer safely discarded. No affiliate publication, spend or income. Actual licensed media, owner approval and publication terms remain gates. Public authority `a4c26936a70912fdcbe5b0ad0e2e7677402a157d`, protected retail v14/history9723. Prior v13 private discovery retained; unrelated retail and freelance operations unchanged.
+
 ## 2026-12-31 — Verified organic personalized puzzle posts
 
 Owner approved organic puzzle promotion; verified public TikTok and Facebook posts, AI/own-brand disclosures where applicable, no paid boost or expense. Native print manual order queue empty and read-only engagement monitoring added. Separate fee-saving program decision pending and supplier quote response awaiting. Public authority `ab1b201fe432ed491551d4df208727be8a661c36`, protected retail v12/history9719. Latest freelance routine read-only check recovered, no inbound/jobs/reservation; protected v5/history9720, public recovery authority unchanged.
