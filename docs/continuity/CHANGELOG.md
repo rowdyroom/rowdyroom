@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Retail seller setup and premium redesign hold
+
+Verified seller onboarding and one separately approved marketplace subscription, with actual financial commitments stored privately. First digital draft save rejected mandatory fields; no listing saved or published. Owner rejected basic graphics: premium original redesign supersedes all basic launch plans. Prior apparel slogan held pending rights screening; research and subscription review gates tracked. No orders or revenue. Public authority `e1a305c5ddb9b7fd4bf503fbc86956029f03e022`; protected v4/history9710, prior versions retained.
+
 ## 2026-12-31 — Retail onboarding refresh and first product draft
 
 Digital marketplace advanced to native identity verification but not complete. Affiliate web creator area verified, mobile marketplace and payout eligibility not confirmed. First original apparel design saved as an unpublished product with a visually verified mockup. No orders, confirmed spend or revenue. Public authority `297b8a8aa0b3dc3caa06291c023fbe15c0816856`, protected v3/history9709, v1/v2 retained. No unrelated changes.
