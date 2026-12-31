@@ -6,6 +6,11 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
+## 2026-12-31 — Do the available work first (owner reaffirmation)
+
+- [Do the Available Work First Law](../ROWDY_ROOM_OPERATOR_LAW.md#do-the-available-work-first-law), Operator Law v2.2, continuity branch commit `50f3f8b63f0a138d9e2b2b6e133a444a6fdb299b`. Exhaust relevant already-connected sources and supported routes for an authorized task; perform all available steps, do not request duplicated information or permission. Personal authentication, user-reserved actions and real blockers are the exception; retain all privacy/security/platform/approval gates. Unmerged.
+- Protected `rowdy-room/law-and-breadcrumb-protocol` v6/history9726 SHA-256 `f57d99e7214651fb601f47605608a53eaeb1bdd980f630e36021bd9fffd26394`; v5 retained including video law. Private recovery indexed SHA-256 `271d115479e4e5b378b5b53bf4f584f35875d232eab0e1e76fcabef893f4d08d`. Next: check available authorized routes before any owner handoff.
+
 ## 2026-12-31 — All-video quality law (owner-directed)
 
 - [Video Production Quality Law](../ROWDY_ROOM_OPERATOR_LAW.md#video-production-quality-law), Operator Law v2.1, continuity branch commit `721cf4e9c9183ee1c9fe71d86928637663adf291`. Applies to all new or revised videos, including commercial/affiliate: actual Psyche Director/Sound Designer/Editor/independent review, suitable Flow and rights-cleared original Suno, natural expressive voice and polished visuals, authentic source preservation, accurate claims/disclosures, no hidden low-quality fallback or automatic spend/publication. Existing rights/security/credit/owner approval gates remain. Unmerged; do not claim main updated.
