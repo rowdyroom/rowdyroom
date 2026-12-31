@@ -6,12 +6,12 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
-## 2026-12-31 — Psyche freelance demand expansion (verified checkpoint)
+## 2026-12-31 — Psyche freelance demand expansion (verified isolated candidate)
 
-- Public authority: [Psyche freelance demand and fulfillment continuity](PSYCHE_FREELANCE_DEMAND_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `3fcc780f437342283354184f3330d8a7781b48b6`. All five demand initiatives approved; new portfolio and scoped custom-quote invitation published; 18 synthetic tests passed; discovery watch expanded without spending.
-- Protected record `psyche/freelance-demand-2026-12-31` v1, history 9704, SHA-256 `98aa4a2a52a6c999fab72e749cdfe8a19207bfb6d1ebdc7903876df62762020b`; continuity run `b9378e6f-5b90-4ccf-a434-34e9dc0a15f3` (five passes, one warning).
-- Dated private recovery checkpoint `freelance-demand-continuity-20261231-v1_PRIVATE.json`, SHA-256 `1400dab5e97ae1f815b39f0f86318a76b1fd83cdb207c113355be6fb9b93fe43`; includes exact protected record/history and references three independently verified recovery archives. Protected record identifies location.
-- Recovery required: new catalog/weekly fulfillment production-equivalent admission and rollback verification; actual paying buyer and completed contract not yet observed. Next safe action: continue authorized read-only discovery and obtain owner approval for any specific paid proposal; require the existing per-order gates and verified new-scope admission before delivery.
+- Public authority: [Psyche freelance demand and fulfillment continuity](PSYCHE_FREELANCE_DEMAND_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `6ced9f2af7afd8c6da8d54e61c0e229fd42255da`. Existing portfolio and scoped quote invitation live; 18/18 initial synthetic cases, 37 isolated integration cases and 98 existing base regressions passed; three rendered pages reviewed. Discovery expanded without spending.
+- Protected record `psyche/freelance-demand-2026-12-31` v2, history 9705, SHA-256 `57490f178c08e79ea5cba1a6beaf7cc5dd41a7e5fbf2703f813d98f92b8ecc0a`; prior v1/history 9704 preserved. Continuity run `36d9f4b0-4261-4681-80f3-201eb6a667bc` (four passes, one warning).
+- Dated private recovery checkpoint `freelance-demand-continuity-20261231-v2_PRIVATE.json`, SHA-256 `14ace313fb5f5c5252bcee243e5b5433136cf069bedef8c096dc1135828a43d9`; four verified archives including isolated v2 recovery, 48/48 payload hashes and exact receipt/proof hashes. Protected record identifies location.
+- Recovery required: custom-origin/base-dispatch guard, migration/rollback and production regression evidence before live new-scope admission; no actual paying client. Next safe action: continue read-only discovery; if a compatible lead arises, obtain non-sensitive sample, permissions, owner approval and native funded milestone evidence, then rehearse and verify the narrow release before any real acceptance or delivery. Existing catalog prices/capacity unchanged; no spend.
 
 ## 2026-12-29 — Rowdys Rebels public event signup recovery (live)
 
