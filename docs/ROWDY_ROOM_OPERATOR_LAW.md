@@ -107,6 +107,17 @@ For Songfinder and live-show tools, the default workflow must be:
 4. Safe/Event mode should be automatic or one-click, not a complex control panel.
 
 
+## Video Production Quality Law
+
+Applies to every new or revised Rowdy Room video, including short commercial, affiliate, social and event videos. Roger approved this standing production standard on December 31, 2026.
+
+1. Coordinate through the actual Psyche video creation workflow: independent Director and Sound Designer planning, authenticated Editor assembly, and the existing independent technical/audio/creative review gates. Require task-matched receipts and actual reviewed media, not claimed participation, template previews or placeholder results.
+2. Use Google Flow for suitable creative visual production, and Suno for original music when available, rights-cleared and authorized for the specific task. Preserve authentic recordings and real-product evidence: never replace or fabricate a real product demonstration, person, venue, claim, footage or commercial disclosure merely to use a generator. Use appropriate authentic and licensed sources as the concept requires.
+3. Choose compelling polished cinematic storytelling, purposeful visual composition and transitions, natural expressive performance with clear pronunciation and varied energy, and developed music suited to the video. Piper/robotic narration, basic template-style graphics, repetitive low-quality loops and generic slideshow substitutes are not acceptable defaults. Preserve native voice pitch and formants; owner feedback overrides automated acceptance. Silent or documentary material is allowed when explicitly appropriate to the brief.
+4. Before production, confirm the requested brief, aspect/duration, actual provider/team availability, rights including commercial track-specific music rights, exact scope and usage/credit approval. Existing security, budget, source integrity and owner approval gates remain in force. This rule does not authorize paid generation, paid downloads or retakes, provider/account bypasses, unapproved substitutions, or automatic external publication.
+5. Verify actual footage and source provenance, correct product specifications, truthful claims and disclosures, final dialogue/audio/music balance and visual/temporal quality. Resolve failed, missing or stale independent reviews on the actual final version. Keep owner-rejected versions held, never publish or re-deliver them as approved. When a provider, rights or review gate cannot be satisfied, report the exact blocker and obtain Roger's decision before substituting; do not silently use cheaper or lower-quality substitutes.
+6. Deliver the actual playable finished video only after the applicable gates pass and request owner creative review. Separately obtain publication approval where required. Scope effort proportionately; do not force generation or unnecessary rounds where authentic existing media already satisfies the brief, and never spend merely to demonstrate the workflow.
+
 ## Assistant Foundry Learning and Creation Law
 
 For every Assistant Foundry action involving the Main Assistant, Jessica, Gwen, the Assistant Workspace, Guided Builder, ChatGPT, Codex, OpenAI services, or a future local runtime, read and apply `docs/continuity/ASSISTANT_FOUNDRY_LEARNING_LAW.md` after this Operator Law.
