@@ -1,5 +1,13 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Dormant custom-quote production guard deployed
+
+Status: dormant guard installed and verified; activation disabled pending a qualified real order and specific owner approval.
+
+- 120/120 base regressions, 51 custom integration cases, 20 monitor tests and three rendered visual checks passed; isolated migration/rollback and live original-row readback verified. No additional setup rewrite needed for a compatible approved milestone.
+- Five existing catalog listings/prices preserved; active-only contract readback zero pre/post, local job/order/reservation counts zero and capacity empty. No custom activation receipt or live rows, marketplace/calendar writes or spend.
+- Public authority commit `4719e0839bdbe975c0f431644027fb67bcaaf68e`; protected v3/history 9706; exact recovery/evidence and warning linked from START_HERE. Prior checkpoints preserved below and in protected history.
+
 ## 2026-12-31 — Isolated custom-quote candidate v2 verified
 
 Status: staging only; no production admission or contract acceptance.
