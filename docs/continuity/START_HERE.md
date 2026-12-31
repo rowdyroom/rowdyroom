@@ -6,10 +6,10 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
-## 2026-12-31 — Correct Rolla pronunciation (owner requirement)
+## 2026-12-31 — Correct Rolla pronunciation (owner clarification supersedes earlier cue)
 
-- [Rolla, Missouri pronunciation](../ROWDY_ROOM_OPERATOR_LAW.md#rolla-missouri-pronunciation), Operator Law v2.3 continuity branch commit `c9fe07094e04903470f09e7b8ed9b9aec613799d`. Say **RAH-luh**, caption **Rolla**, optionally use phonetic speech input. Actual spoken-media listening before release; ASR spelling alone insufficient. Mispronunciation is a targeted hold. Installed video workflow skill verified. Unmerged.
-- Protected `rowdy-room/law-and-breadcrumb-protocol` v7/history9727 SHA-256 `8ec736ff2bcd93e0bafdb54700fbcd0de72c51013eabb07dd06aa8492c1eb8b1`; prior v6 and video quality retained. Local private recovery SHA-256 `a0b1c4d787710d8d01044a7a7e3bc536956c2bd519e59b0b4012ce09fcb2665a`. Next: ensure actual audio QA validates the named city, not merely its transcript.
+- [Rolla, Missouri pronunciation](../ROWDY_ROOM_OPERATOR_LAW.md#rolla-missouri-pronunciation), Operator Law v2.4 continuity branch commit `1b74377451a9a67a69770a6db5f34927b81cb75f`. Preferred cue **raa-luh**, caption **Rolla**, owner's actual spoken word in approved dry reference is ground truth. Normal spelling or authentic recorded word allowed when correct; actual spoken-media listening required before release. ASR spelling alone insufficient; targeted mispronunciation holds release. Installed video workflow skill verified. Unmerged.
+- Protected `rowdy-room/law-and-breadcrumb-protocol` v8/history9728 SHA-256 `f857579190d698685aa161cc7978ab4f651936ae071233af50f837c938b8e731`; prior v7 and other laws retained. Private local recovery SHA-256 `6af03b057c61d252aef17843dc9a44d0c4662163d16796b20872588ff028c2e8`. Next: use the actual voice reference for spoken QA, do not force superseded phonetic cue.
 
 ## 2026-12-31 — Do the available work first (owner reaffirmation)
 
