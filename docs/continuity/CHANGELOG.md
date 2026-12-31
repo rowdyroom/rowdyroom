@@ -1,5 +1,13 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Psyche freelance demand expansion checkpoint
+
+Status: public portfolio and repeat-work invitation live; four synthetic pilots verified, two new custom schemas pending production-equivalent gates.
+
+- Preserved five existing offers and their prices; published new demonstration and broadened read-only job discovery; no buyer contact or spending. All five user-approved improvements progressed.
+- 18/18 synthetic cases passed; new custom work remains scope-, rights-, funding-, privacy-, approval-, capacity- and QA-gated. No new paid seller subscription or client award verified.
+- Public authority commit `3fcc780f437342283354184f3330d8a7781b48b6`; protected v1/history 9704; recovery and exact warning referenced in START_HERE.
+
 ## 2026-12-29 — Advanced guide library and private coaching release
 
 Status: Live and verified; physical voice and real member profile/log untested.
