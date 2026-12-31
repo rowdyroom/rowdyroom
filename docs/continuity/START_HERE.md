@@ -1,10 +1,17 @@
 # Rowdy Room Continuity — START HERE
 
 **Status:** Active public-safe breadcrumb root  
-**Last updated:** 2026-12-29  
+**Last updated:** 2026-12-31  
 **Owner:** Roger Jamsek
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
+
+## 2026-12-31 — Psyche freelance demand expansion (verified checkpoint)
+
+- Public authority: [Psyche freelance demand and fulfillment continuity](PSYCHE_FREELANCE_DEMAND_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `3fcc780f437342283354184f3330d8a7781b48b6`. All five demand initiatives approved; new portfolio and scoped custom-quote invitation published; 18 synthetic tests passed; discovery watch expanded without spending.
+- Protected record `psyche/freelance-demand-2026-12-31` v1, history 9704, SHA-256 `98aa4a2a52a6c999fab72e749cdfe8a19207bfb6d1ebdc7903876df62762020b`; continuity run `b9378e6f-5b90-4ccf-a434-34e9dc0a15f3` (five passes, one warning).
+- Dated private recovery checkpoint `freelance-demand-continuity-20261231-v1_PRIVATE.json`, SHA-256 `1400dab5e97ae1f815b39f0f86318a76b1fd83cdb207c113355be6fb9b93fe43`; includes exact protected record/history and references three independently verified recovery archives. Protected record identifies location.
+- Recovery required: new catalog/weekly fulfillment production-equivalent admission and rollback verification; actual paying buyer and completed contract not yet observed. Next safe action: continue authorized read-only discovery and obtain owner approval for any specific paid proposal; require the existing per-order gates and verified new-scope admission before delivery.
 
 ## 2026-12-29 — Rowdys Rebels public event signup recovery (live)
 
