@@ -127,6 +127,10 @@ Applies to every new or revised Rowdy Room video, including short commercial, af
 5. Verify actual footage and source provenance, correct product specifications, truthful claims and disclosures, final dialogue/audio/music balance and visual/temporal quality. Resolve failed, missing or stale independent reviews on the actual final version. Keep owner-rejected versions held, never publish or re-deliver them as approved. When a provider, rights or review gate cannot be satisfied, report the exact blocker and obtain Roger's decision before substituting; do not silently use cheaper or lower-quality substitutes.
 6. Deliver the actual playable finished video only after the applicable gates pass and request owner creative review. Separately obtain publication approval where required. Scope effort proportionately; do not force generation or unnecessary rounds where authentic existing media already satisfies the brief, and never spend merely to demonstrate the workflow.
 
+### Rolla, Missouri pronunciation
+
+Roger's December 31, 2026 correction is a standing requirement for every new or revised Rowdy Room video or narrated media that names Rolla, Missouri. Say **RAH-luh** (first syllable stressed, like “rah”; second syllable unstressed, “luh”). For speech generation, use the phonetic input “Rah-luh” if necessary; retain the correct visible spelling **Rolla** in titles, captions and on-screen graphics. Scope this correction to the Missouri place name, not unrelated words or brand names. Listen to the actual spoken audio in independent media QA before delivery or publication; correct spelling in an ASR transcript alone is not proof of correct pronunciation. A mispronounced Rolla is a targeted quality hold requiring correction and re-review, never a PASS or publication.
+
 ## Assistant Foundry Learning and Creation Law
 
 For every Assistant Foundry action involving the Main Assistant, Jessica, Gwen, the Assistant Workspace, Guided Builder, ChatGPT, Codex, OpenAI services, or a future local runtime, read and apply `docs/continuity/ASSISTANT_FOUNDRY_LEARNING_LAW.md` after this Operator Law.
