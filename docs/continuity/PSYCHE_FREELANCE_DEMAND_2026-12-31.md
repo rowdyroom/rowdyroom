@@ -1,7 +1,7 @@
 # Psyche freelance demand and fulfillment continuity
 
 **Checkpoint:** 2026-12-31  
-**State:** Live portfolio and discovery; isolated custom-quote integration verified, no live admission or client award.
+**State:** Live portfolio and discovery; custom-quote guard deployed in dormant admission-disabled mode, no client award.
 
 ## Approved direction
 
@@ -17,7 +17,7 @@ The owner approved all five improvements: prioritize legitimate buyer-posted pai
 
 ## Service scope and gates
 
-Existing exact-duplicate cleanup and exact coded-text PDF extraction remain available only within previously verified limits. Product catalog CSV conversion and weekly operational report generation use bounded non-sensitive schemas and separately staged synthetic proofs; the isolated production-equivalent rehearsal passed, but live admission and migration/rollback gates remain unverified. Do not treat staging proof or a public custom-quote invitation as a production listing, funded contract or permission to run a customer's actual data. Preserve the existing global capacity, source-rights, permission, funding, privacy, QA, calendar and delivery gates.
+Existing exact-duplicate cleanup and exact coded-text PDF extraction remain available only within previously verified limits. Product catalog CSV conversion and weekly operational report generation use bounded non-sensitive schemas and separately staged synthetic proofs; the isolated production-equivalent rehearsal and staged migration/rollback passed; the narrow guard is now installed in dormant mode. A separately owner-approved activation receipt and per-order gates are still required. Do not treat staging proof or a public custom-quote invitation as a production listing, funded contract or permission to run a customer's actual data. Preserve the existing global capacity, source-rights, permission, funding, privacy, QA, calendar and delivery gates.
 
 ## Verified isolated custom-quote candidate v2 (supersedes initial pending rehearsal)
 
@@ -26,6 +26,13 @@ Existing exact-duplicate cleanup and exact coded-text PDF extraction remain avai
 - Dated recovery archive verified 48/48 payload hashes and ZIP integrity. Protected evidence identifies the exact receipt, final proof and release checklist.
 - This is deliberately **stage-only**. Live base dispatch has an unknown-scope fallback that must be guarded before an additive release. No production code, live ledger, registry, catalog, payment, bid or customer contact was changed. Existing five catalog prices and global capacity remain unchanged.
 
+## Verified dormant production guard (supersedes v2 staging-only hold)
+
+- Clean full 120/120 base regression suite, 51 distinct custom integration cases and 20 original monitor tests passed; three rendered pages visually checked. Isolated migration, idempotency, original-row preservation and rollback were verified. The release archive passed 87/87 payload hashes.
+- A narrow custom-origin/base-dispatch guard was deployed in dormant mode with verified rollback backup and installed code readback. Original five catalog services and prices, previous database rows, original monitor and catalog registries, and global single-capacity behavior were preserved.
+- Pre/post native readback reported five active listings and zero active contracts; pending or unseen purchases cannot be ruled out by this check. Local readback reported no jobs, orders or reservations, empty capacity, no custom rows and no activation receipt. No custom admission was enabled.
+- No marketplace writes, calendar writes, bids, payment, real acceptance or delivery occurred. No additional setup or rewrite is needed for a compatible lead; activation is specifically owner-gated.
+
 ## Next safe action
 
-Continue authorized read-only job discovery. For a genuinely qualified lead, obtain an actual compatible non-sensitive sample and explicit source rights, permissions and native funded milestone evidence; present verified economics for owner approval before spend. Rehearse the narrow custom-origin/base-dispatch guard, migration and rollback; verify production release and existing workflow regressions before any real new-scope admission, contract acceptance or delivery. No customer information or private marketplace data belongs in this public record. Protected receipts and dated recovery package identifiers are linked from START_HERE.
+Continue authorized read-only job discovery. For a genuinely qualified lead, obtain an actual compatible non-sensitive sample and explicit source rights, permissions and native funded milestone evidence; present verified economics for owner approval before spend. For a compatible paid milestone, independently verify current native terms, funding, sample, rights and permission, global capacity/calendar, and fresh specific owner approval; create a verified activation receipt tied to the exact deployed hashes before explicit custom admission. Retain all existing QA and delivery gates; do not automatically accept, publish, spend or deliver. No customer information or private marketplace data belongs in this public record. Protected receipts and dated recovery package identifiers are linked from START_HERE.
