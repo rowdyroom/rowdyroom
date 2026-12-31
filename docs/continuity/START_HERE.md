@@ -6,6 +6,11 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
+## 2026-12-31 — Affiliate creator showcase and desktop workflow verified
+
+- [Retail and affiliate readiness](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `a4c26936a70912fdcbe5b0ad0e2e7677402a157d`. Owner-added one eligible showcase product; temporary desktop composer verified product anchor and paid-partnership disclosure, then discarded. No affiliate publication or revenue. Actual media, rights, terms and owner approval remain gates.
+- Protected `psyche/retail-pilots-2026-12-31` v14/history9723 SHA-256 `81ff2b54c613939cc365f56214e417c5d31c85bd84d1163e91ae13c4d5169a07`; all prior versions preserved. Private local recovery indexed SHA-256 `f75f3114ecbe10a225673f4604cb6ec8e5e884ff78b2ecf9ff2ff939e3a346a5`.
+
 ## 2026-12-31 — Psyche retail pilots (public personalized puzzle and organic promotion)
 
 - [Four retail pilots](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `ab1b201fe432ed491551d4df208727be8a661c36`. [After Dark](https://www.etsy.com/listing/4652563588/after-dark-karaoke-and-dj-stream-deck) and [custom photo puzzle](https://rowdy-room-studio.printify.me/product/37244117) public. Both puzzle promotions verified public (TikTok and Facebook); organic, no spend. Manual order queue empty, engagement watch scheduled; additional products held.
