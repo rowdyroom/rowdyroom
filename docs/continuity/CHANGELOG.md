@@ -1,5 +1,13 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Isolated custom-quote candidate v2 verified
+
+Status: staging only; no production admission or contract acceptance.
+
+- 37 distinct integration cases, 98 existing base regressions and independent visual check of three rendered pages passed. The isolated receipt-to-package-to-terminal flow and separate weekly milestones were tested; duplicate week rejected.
+- Existing live dispatch has an unknown-scope fallback requiring a narrow guard, migration, rollback and regression verification before real custom-scope activation. Existing five catalogs and capacity unchanged. No production change, buyer contact, contract or spend.
+- Public authority commit `6ced9f2af7afd8c6da8d54e61c0e229fd42255da`; protected v2/history 9705; recovery and warning linked from START_HERE. Initial checkpoint preserved below and in protected history.
+
 ## 2026-12-31 — Psyche freelance demand expansion checkpoint
 
 Status: public portfolio and repeat-work invitation live; four synthetic pilots verified, two new custom schemas pending production-equivalent gates.
