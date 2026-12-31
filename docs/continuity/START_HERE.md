@@ -6,11 +6,11 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
-## 2026-12-31 — Psyche retail pilots (onboarding and unpublished product)
+## 2026-12-31 — Psyche retail pilots (seller setup and premium redesign hold)
 
-- [Four retail pilots](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `297b8a8aa0b3dc3caa06291c023fbe15c0816856`. Digital onboarding advanced; required identity confirmation still pending. Affiliate creator area available but mobile eligibility not confirmed. First apparel draft saved and mockup verified, not published. No confirmed charge, orders, launch or revenue; existing freelance untouched.
-- Protected `psyche/retail-pilots-2026-12-31` v3, history 9709, SHA-256 `7eed60b9471e5697a3f421843aff3ea13bcf098ebc0a86b372980a7fcf4d9f5b`; v1/v2 retained. Checks `b9a904a7-4300-410c-8b71-a37da1de64da`: 4 pass, 1 warning (launch gates). Private recovery indexed privately, SHA-256 `13efd18d9e07b623ad39de34f3ca1c5229ac1afe8cc6a7de893946867dc5739b`.
-- Next: verify native identity acceptance, mobile product/payout eligibility, store connection and exact goods/rights/costs; no ads or subscriptions. Dashboard is local only.
+- [Four retail pilots](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `e1a305c5ddb9b7fd4bf503fbc86956029f03e022`. Digital seller onboarding and specific subscription verified; bounded commitment tracked privately. No saved/listed digital product; basic designs rejected and held for premium redesign. Prior apparel draft held pending rights-screened redesign. No orders or revenue.
+- Protected `psyche/retail-pilots-2026-12-31` v4, history 9710, SHA-256 `63f2666eece8d18c72d4f3ac42f40851ee62596e77fc7c80629546fef676860e`; v1–v3 retained. Checks `2e67e9ab-1bca-4679-a41f-41789a34317c`: 4 pass, 1 warn. Private recovery indexed privately, SHA-256 `ee7838e39e9ca73a4c8219c7f32fa825978da0c75e4d22580aa151ffb7b9695f`.
+- Next: owner-approved premium visual plan, exact goods/rights/costs and native listing fields, mobile eligibility and subscription value review before renewal. No ads, further subscriptions, or launch of rejected/rights-held drafts.
 
 ## 2026-12-31 — Psyche freelance demand expansion (dormant guard deployed)
 
