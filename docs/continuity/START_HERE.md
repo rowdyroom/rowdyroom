@@ -6,11 +6,11 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
-## 2026-12-31 — Psyche retail pilots (private staging)
+## 2026-12-31 — Psyche retail pilots (bounded onboarding)
 
-- [Four retail pilots](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `f192053d7d9a549d78d9fec6aaeeb4ffc89d80f8`. Original digital icon packages and local manual dashboard verified; affiliate, print-on-demand and wholesale remain gated. No launch or revenue verified; existing freelance untouched.
-- Protected `psyche/retail-pilots-2026-12-31` v1, history 9707, SHA-256 `2734afcdac0be1e9363abe8ec41e43a5e06b3e507379367f696134e3bffe6b8b`; continuity checks `74d7c33f-eefe-43ee-8d5c-bec52138fac2`: 5 pass, 1 warning (marketplace acceptance pending). Private recovery checkpoint indexed by protected authority; SHA-256 `7b6c2087956cdc9a277a8bce0222ba640cc3215e10e7431ddb7b3af4c40d3ced`.
-- Next: resolve native eligibility, creative review, exact costs/rights, and specific owner spend/launch approval; do not assume dashboard controls affect marketplaces.
+- [Four retail pilots](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `c76f9ce6bd0156b46429139a3a0083cb44142564`. Bounded setup approved; digital marketplace onboarding awaits owner verification; free print provider account registered but store unconnected. Three private artwork drafts and contest kit verified locally. No confirmed spending, launch or revenue; existing freelance untouched.
+- Protected `psyche/retail-pilots-2026-12-31` v2, history 9708, SHA-256 `9890d3aa6c2203c40e940749c4492b95b5cce2cad274115ed4a104e431b074fa`; v1/history9707 retained. Checks `e5303d4f-2702-4820-a0e1-a1681707d886`: 5 pass, 1 warning (launch gates). Private recovery checkpoint indexed privately; SHA-256 `89b928e34e9ed588ac6a54007238b300296f4e76115c563c198fe01b9dcd2c9e`.
+- Next: owner native onboarding, complete channel connection, creative review, exact costs/rights and eligibility, remain within approved bounded setup; no ads or subscriptions. Dashboard is local only.
 
 ## 2026-12-31 — Psyche freelance demand expansion (dormant guard deployed)
 
