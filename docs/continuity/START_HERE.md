@@ -6,6 +6,11 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
+## 2026-12-31 — All-video quality law (owner-directed)
+
+- [Video Production Quality Law](../ROWDY_ROOM_OPERATOR_LAW.md#video-production-quality-law), Operator Law v2.1, continuity branch commit `721cf4e9c9183ee1c9fe71d86928637663adf291`. Applies to all new or revised videos, including commercial/affiliate: actual Psyche Director/Sound Designer/Editor/independent review, suitable Flow and rights-cleared original Suno, natural expressive voice and polished visuals, authentic source preservation, accurate claims/disclosures, no hidden low-quality fallback or automatic spend/publication. Existing rights/security/credit/owner approval gates remain. Unmerged; do not claim main updated.
+- Protected `rowdy-room/law-and-breadcrumb-protocol` v5/history9725 SHA-256 `90d867cbb70c3724d5882f3e3126dd833aff2284f33016e7296e9db98b45b537`; prior v4 preserved. Local recovery indexed privately SHA-256 `2b3540cbe9f6e2cf1c0238120db4c1539bd477277b1c31e6c3b1a5fa6c6c3bac`; installed video workflow skill readback verified. Previous rejected 21-second robotic-voice candidate held. Next: use the updated workflow with actual provider rights and review, request owner decision on real blockers before substitution.
+
 ## 2026-12-31 — Affiliate creator showcase and desktop workflow verified
 
 - [Retail and affiliate readiness](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `a4c26936a70912fdcbe5b0ad0e2e7677402a157d`. Owner-added one eligible showcase product; temporary desktop composer verified product anchor and paid-partnership disclosure, then discarded. No affiliate publication or revenue. Actual media, rights, terms and owner approval remain gates.
