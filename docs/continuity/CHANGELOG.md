@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Retail premium candidates and market research
+
+Original premium icon candidate has 51 distinct actions, 1,067 packaged PNGs and 941 distinct file hashes; ZIP integrity verified. Private vector-derived print candidate and storefront brand kit staged; physical tests remain. Thirteen source-backed research options assessed; none fully cleared, specialist deadline failure explicitly retained. No extra spending or launch; public authority `c9edff0bf36b92900e03a1206f2bfa2b6967ada3`, protected v5/history9711 and prior versions retained.
+
 ## 2026-12-31 — Retail seller setup and premium redesign hold
 
 Verified seller onboarding and one separately approved marketplace subscription, with actual financial commitments stored privately. First digital draft save rejected mandatory fields; no listing saved or published. Owner rejected basic graphics: premium original redesign supersedes all basic launch plans. Prior apparel slogan held pending rights screening; research and subscription review gates tracked. No orders or revenue. Public authority `e1a305c5ddb9b7fd4bf503fbc86956029f03e022`; protected v4/history9710, prior versions retained.
