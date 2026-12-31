@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Retail onboarding refresh and first product draft
+
+Digital marketplace advanced to native identity verification but not complete. Affiliate web creator area verified, mobile marketplace and payout eligibility not confirmed. First original apparel design saved as an unpublished product with a visually verified mockup. No orders, confirmed spend or revenue. Public authority `297b8a8aa0b3dc3caa06291c023fbe15c0816856`, protected v3/history9709, v1/v2 retained. No unrelated changes.
+
 ## 2026-12-31 — Retail bounded onboarding and draft QA
 
 Owner approved bounded setup without subscriptions or ads; actual spend remains zero. Digital onboarding has reached owner identity/banking verification; free POD account registered, storefront unconnected. Three artwork drafts verified against 13 hashes and private contest-kit passed 23 retained checks and ZIP CRC. No retail launch or revenue. Public authority `c76f9ce6bd0156b46429139a3a0083cb44142564`; protected v2/history9708, original v1 preserved; gate details private.
