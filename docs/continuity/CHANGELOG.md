@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Retail bounded onboarding and draft QA
+
+Owner approved bounded setup without subscriptions or ads; actual spend remains zero. Digital onboarding has reached owner identity/banking verification; free POD account registered, storefront unconnected. Three artwork drafts verified against 13 hashes and private contest-kit passed 23 retained checks and ZIP CRC. No retail launch or revenue. Public authority `c76f9ce6bd0156b46429139a3a0083cb44142564`; protected v2/history9708, original v1 preserved; gate details private.
+
 ## 2026-12-31 — Retail pilot staging
 
 Four separate marketplace paths prepared, no retail launch or spend. Original icon packages verified (seven archives; 308 packaged images across six packs and a combined bundle); independent local dashboard controls/seed test passed. Affiliate, print-on-demand, wholesale require actual eligibility, rights, exact economics and approval before acceptance. Supplier marketplace restriction is an exclusion, not a workaround. No change to freelance. Public authority `f192053d7d9a549d78d9fec6aaeeb4ffc89d80f8`; protected stage v1/history 9707, recovery and checks in START_HERE.
