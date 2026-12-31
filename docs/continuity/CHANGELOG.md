@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Retail payout verified and new product-selection hold
+
+Native print storefront payout onboarding complete; no actual payout, orders, paid samples or new spending. Owner clarified specific original physical products were not chosen: three native drafts and prior RC candidate all unpublished, RC deprioritized, and no paid samples planned. Offline personalized draft QA and a private second digital kit complete only as candidate work; new launches held pending owner selection, completed-sales/sell-through and exact costs/QA, and team repair/original work. Existing premium public digital listing unchanged. Public authority `ed85a501a30c70f8cb0de533b4cbda8d3705fb88`; protected v7/history9713, previous versions preserved.
+
 ## 2026-12-31 — First public digital retail listing and free physical storefront
 
 Owner-approved premium After Dark listing active/public, digital ZIP verified (16.81 MB, 1,067 PNGs/941 distinct hashes); no physical device acceptance claimed. Store branding saved, read-only sales watch baseline zero. Free print storefront terms accepted with explicit selection, manual approvals configured, three physical drafts unpublished; owner payout setup, physical sample QA, personalized fields and precise fulfillment costs remain. Additional artwork and wholesale drafts held; no added charges, orders or revenue. Public authority `d589d75d02a2dabec6122b27cb58414c0a5018dc`; private v6/history9712, earlier versions preserved.
