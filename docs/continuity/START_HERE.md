@@ -6,11 +6,11 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
-## 2026-12-31 — Psyche retail pilots (native sold evidence; candidate-only hold)
+## 2026-12-31 — Psyche retail pilots (bounded research routes verified; product holds remain)
 
-- [Four retail pilots](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `0e96da656dd616319034629281b1bb9f1af0af05`. [After Dark](https://www.etsy.com/listing/4652563588/after-dark-karaoke-and-dj-stream-deck) remains sole public listing, one view last observed. Native sold-item research found mixed and weak comparable evidence, no exact physical candidate cleared. Narrow manager consultation passed; general browser acceptance pending. No new purchases or publication.
-- Protected `psyche/retail-pilots-2026-12-31` v8/history9714, SHA-256 `5d70a30b78c344b449229c73dce818bfecf713a217340624af60071f4115dc80`; v1–v7 retained. Checks `e06ce479-ea7b-4640-8131-53acc45db27f`: 5 pass, 1 warn. Private recovery indexed privately, SHA-256 `f710add944a360210afce1bcb15a39d7bbc5fba22f17023ab8149f2cf1dfe328`.
-- Next: maintain existing listing; hold additional product releases until evidence, exact margins and owner selection. Do not treat noisy aggregates as product demand, or narrow manager acceptance as general browser proof. No paid samples, ads, new subscriptions.
+- [Four retail pilots](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `1973e027ac7d2dd904a967c000d9a86504fcb60a`. [After Dark](https://www.etsy.com/listing/4652563588/after-dark-karaoke-and-dj-stream-deck) sole public listing; one view last observed. Native sold-item evidence does not clear exact physical candidates. Both narrow source-bound manager and focused browser consultation completed; browser source fetch blocked, official payout terms independently verified. General/scheduled reliability not established. No new charges/orders/publication.
+- Protected `psyche/retail-pilots-2026-12-31` v9/history9715, SHA-256 `427a606180a28544ff95770a515587b6a718db088557cecefc89e27737be6646`; v1–v8 retained. Checks `5ae3c154-0b0b-43d7-b933-db5173475c77`: 5 pass, 1 warn. Private recovery indexed privately, SHA-256 `b88ffaa876de0fd9c38b87e1a7e9083dd6a0fc1c1090685be122b9f5b99f83ac`.
+- Next: maintain existing digital listing and evidence-led physical hold until owner selection, margin, QA and exact supply/fulfillment proof. Distinguish verified bounded consultations from general reliability. No paid samples, ads or added subscriptions.
 
 ## 2026-12-31 — Psyche freelance demand expansion (dormant guard deployed)
 
