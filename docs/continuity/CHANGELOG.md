@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Rolla pronunciation law
+
+Owner requires spoken **RAH-luh** for Rolla, Missouri and visible **Rolla** spelling. Actual spoken audio listening is required in QA; ASR spelling alone is insufficient, and targeted mispronunciation holds delivery/publication until corrected and re-reviewed. Public law v2.3 continuity branch commit `c9fe07094e04903470f09e7b8ed9b9aec613799d`, protected v7/history9727, installed video workflow skill exact readback verified. Earlier laws retained. No generation/spend/publication.
+
 ## 2026-12-31 — Owner reaffirmed available-work-first rule
 
 Operator Law v2.2 requires exhausting relevant authorized connected inbox/messages, browsers, computers, files and supported routes before requesting owner effort. Perform possible steps directly; no repeated authorization or information requests, and hand off only unavoidable authentication, user-reserved action or verified blocker. Privacy, security, platform and approval requirements remain. All-video v2.1 retained. Public continuity branch commit `50f3f8b63f0a138d9e2b2b6e133a444a6fdb299b` unmerged; protected law protocol v6/history9726.
