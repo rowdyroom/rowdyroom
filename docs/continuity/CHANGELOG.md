@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Owner-directed all-video quality law
+
+Operator Law v2.1 applies actual Director, Sound Designer, Editor and independent quality gates to all new or revised video work, including commercial/affiliate. Suitable Flow and rights-cleared original Suno, natural expressive voice and polished design, authentic media and truthful disclosures; no silent low-quality substitutes, unauthorized credit use, security bypass or automatic publication. Existing gates preserved. Installed video workflow skill readback verified; prior owner-rejected robotic-voice candidate held. Public authority `721cf4e9c9183ee1c9fe71d86928637663adf291` on continuity branch unmerged; protected law protocol v5/history9725. No generation or publishing.
+
 ## 2026-12-31 — Affiliate showcase and desktop composer verified
 
 Owner added one verified eligible product; desktop showcase and temporary product-anchor/paid-partnership disclosure test verified. Temporary composer safely discarded. No affiliate publication, spend or income. Actual licensed media, owner approval and publication terms remain gates. Public authority `a4c26936a70912fdcbe5b0ad0e2e7677402a157d`, protected retail v14/history9723. Prior v13 private discovery retained; unrelated retail and freelance operations unchanged.
