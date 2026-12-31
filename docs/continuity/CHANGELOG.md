@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Rolla cue clarified by owner
+
+Operator Law v2.4 supersedes the earlier RAH-luh phonetic cue with **raa-luh**. Owner's actual spoken Rolla in approved dry reference is ground truth; normal spelling or authentic recording permissible if correct. Visible spelling Rolla and actual audio QA/targeted hold remain. Public continuity branch commitment `1b74377451a9a67a69770a6db5f34927b81cb75f`; protected v8/history9728, installed video workflow skill exact readback. Earlier laws preserved; no generation/spend.
+
 ## 2026-12-31 — Rolla pronunciation law
 
 Owner requires spoken **RAH-luh** for Rolla, Missouri and visible **Rolla** spelling. Actual spoken audio listening is required in QA; ASR spelling alone is insufficient, and targeted mispronunciation holds delivery/publication until corrected and re-reviewed. Public law v2.3 continuity branch commit `c9fe07094e04903470f09e7b8ed9b9aec613799d`, protected v7/history9727, installed video workflow skill exact readback verified. Earlier laws retained. No generation/spend/publication.
