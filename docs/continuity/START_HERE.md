@@ -6,11 +6,11 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
-## 2026-12-31 — Psyche retail pilots (premium candidates and demand research)
+## 2026-12-31 — Psyche retail pilots (first public digital listing)
 
-- [Four retail pilots](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `c9edff0bf36b92900e03a1206f2bfa2b6967ada3`. New premium icon candidate verified (51 actions, 1,067 PNGs), private print sample candidate and storefront brand kit staged. Source-backed 13-option report verified, no fully cleared SKU. Prior basic/rights-held drafts remain unpublished. No additional charges, orders or revenue.
-- Protected `psyche/retail-pilots-2026-12-31` v5, history 9711, SHA-256 `165c764cd484e28fe5f241e02b48fe760e09e037217bfda5e31054697dc4d7b5`; v1–v4 retained. Checks `8b772472-b5d4-45ef-a012-f97ca0a32587`: 6 pass, 1 warn. Private recovery indexed privately, SHA-256 `bc90f3fd79860b1e261fbe9e66f466b7e1e201b523439016ab6da134950bf1f4`.
-- Next: validate premium physical-device/print acceptance, rights and exact SKU economics, supplier and marketplace permissions, native listing and mobile eligibility, subscription value review. No ads, further subscriptions or publication of rejected drafts.
+- [Four retail pilots](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `d589d75d02a2dabec6122b27cb58414c0a5018dc`. Premium [After Dark](https://www.etsy.com/listing/4652563588/after-dark-karaoke-and-dj-stream-deck) digital listing active/public with one verified ZIP, zero sales baseline; native physical device test outstanding. Free print storefront created, three private native drafts, payout and physical product QA remain held. No additional charge or revenue.
+- Protected `psyche/retail-pilots-2026-12-31` v6, history 9712, SHA-256 `72a3144ad301c747c3d4322a64d0527ce5cb68fada6cb6e4bde2914d8d8c822c`; v1–v5 retained. Checks `15047d6b-7a51-4aaa-9915-b65ae027ea4d`: 6 pass, 1 warn. Private recovery indexed privately, SHA-256 `124ed7c00ef788f5081f844fe24adc05d8441b026dedaeec458d666d7f44d795`.
+- Next: sales watch read-only, owner payout setup, native personalizable fields, exact shipping/tax/returns/physical QA, rights and cost checks, supplier/mobile eligibility. Earlier rejected and rights-held drafts remain unpublished; no ads or further subscriptions.
 
 ## 2026-12-31 — Psyche freelance demand expansion (dormant guard deployed)
 
