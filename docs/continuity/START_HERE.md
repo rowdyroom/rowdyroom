@@ -6,6 +6,12 @@
 
 Start new, compacted, reconstructed, contradictory, material, high-risk, or manifest-changed Rowdy Room work here after reading the complete Operator Law. For an ordinary continuation in a verified session, check the Session Manifest and load only changed or task-relevant records. Do not rely on unverified chat memory. Missing or contradictory facts remain **Recovery required**.
 
+## 2026-12-31 — Psyche retail pilots (private staging)
+
+- [Four retail pilots](PSYCHE_RETAIL_PILOTS_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `f192053d7d9a549d78d9fec6aaeeb4ffc89d80f8`. Original digital icon packages and local manual dashboard verified; affiliate, print-on-demand and wholesale remain gated. No launch or revenue verified; existing freelance untouched.
+- Protected `psyche/retail-pilots-2026-12-31` v1, history 9707, SHA-256 `2734afcdac0be1e9363abe8ec41e43a5e06b3e507379367f696134e3bffe6b8b`; continuity checks `74d7c33f-eefe-43ee-8d5c-bec52138fac2`: 5 pass, 1 warning (marketplace acceptance pending). Private recovery checkpoint indexed by protected authority; SHA-256 `7b6c2087956cdc9a277a8bce0222ba640cc3215e10e7431ddb7b3af4c40d3ced`.
+- Next: resolve native eligibility, creative review, exact costs/rights, and specific owner spend/launch approval; do not assume dashboard controls affect marketplaces.
+
 ## 2026-12-31 — Psyche freelance demand expansion (dormant guard deployed)
 
 - Public authority: [Psyche freelance demand and fulfillment continuity](PSYCHE_FREELANCE_DEMAND_2026-12-31.md), branch `agent/rowdy-room-continuity`, commit `4719e0839bdbe975c0f431644027fb67bcaaf68e`. Portfolio and expanded discovery live; new custom quote guard deployed dormant after 120/120 base, 51 custom, 20 monitor tests and three visual checks; migration/rollback verified.
