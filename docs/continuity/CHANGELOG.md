@@ -1,5 +1,9 @@
 # Rowdy Room Continuity Changelog
 
+## 2026-12-31 — Retail pilot staging
+
+Four separate marketplace paths prepared, no retail launch or spend. Original icon packages verified (seven archives; 308 packaged images across six packs and a combined bundle); independent local dashboard controls/seed test passed. Affiliate, print-on-demand, wholesale require actual eligibility, rights, exact economics and approval before acceptance. Supplier marketplace restriction is an exclusion, not a workaround. No change to freelance. Public authority `f192053d7d9a549d78d9fec6aaeeb4ffc89d80f8`; protected stage v1/history 9707, recovery and checks in START_HERE.
+
 ## 2026-12-31 — Dormant custom-quote production guard deployed
 
 Status: dormant guard installed and verified; activation disabled pending a qualified real order and specific owner approval.
